@@ -239,6 +239,16 @@ map2 <-
   tm_title("Sichtungen – Wiesel und Co")
 
 # ── 5. Save ───────────────────────────────────────────────────────────────────
+fix_html_title <- function(file, title) {
+  html <- readLines(file)
+  html <- sub("<title>leaflet</title>", paste0("<title>", title, "</title>"), html, fixed = TRUE)
+  writeLines(html, file)
+}
+
 tmap_save(map1, "map_massnahmen.html")
+fix_html_title("map_massnahmen.html", "Massnahmen \u2013 Wiesel und Co")
+
 tmap_save(map2, "map_sichtungen.html")
+fix_html_title("map_sichtungen.html", "Sichtungen \u2013 Wiesel und Co")
+
 cat("Maps saved:\n  map_massnahmen.html\n  map_sichtungen.html\n")
