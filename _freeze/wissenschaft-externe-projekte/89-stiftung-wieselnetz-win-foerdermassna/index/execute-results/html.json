@@ -1,0 +1,15 @@
+{
+  "hash": "b63793b34025953ddee2fde62173c7bc",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Fördermassnahmen für Wiesel im Landwirtschaftsgebiet (Wieselnetz)'\ndescription: |\n  Ziel dieses Projektes war es, Grundlagen zur Wieselförderung im gesamten Landwirtschaftsgebiet der Schweiz zur Verfügung zu stellen. Dabei wurden zusammen mit dem Partner Agrofutura interdisziplinär praktische Anleitungen erarbeitet, welche Landwirten und Landwirtschaftsberatern einen Überblick über wirkungsvolle Massnahmen zur Wieselförderung bieten.\ndate: 2017-03-05\nimage: WIN_foerdermassnahmen.png\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](WIN_foerdermassnahmen.png){width=292}\n:::\n:::\n\n\nDie <a href=\"http://wieselnetz.ch/wp-content/uploads/2018/02/Heft_Wieselfoerdermassnahmen_D_Ed2_CMYK.pdf\" target=\"_blank\">2014er- und 2018 überarbeitete Publikation</a> ermöglicht es Praktikerinnen und Praktikern, eigenständig zu überlegen\nund planen, welche Massnahmen zur Unterstützung der Wiesel auf einen\nBetrieb passen. Die Massnahmen können so auch ohne Hilfe von aussen mit\nder für Wiesel notwendigen Qualität und Wirksamkeit umgesetzt werden.\nZudem zeigt das Heft mögliche finanzielle Beiträge für die getroffenen\nMassnahmen auf (Beitragsansätze Agrarpolitik 2018 – 2021).\n\n\n\n\n\n<!--http://wieselundco.ch/wissenschaft/externe-projekte/89-stiftung-wieselnetz-win-foerdermassnahmen-fuer-wiesel-im-landwirtschaftsgebiet-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "042e6879e0f2e0234c41bf95145cae28",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Paul Marchesi ist verstorben'\ndescription: |\n  Vor kurzem hat uns diese tragische Nachricht von Wildtier Schweiz erreicht: \"Bestürzt und mit grosser Trauer müssen wir Euch mitteilen, dass Paul Marchesi plötzlich verstorben ist. (...) Wir nehmen von Paul Abschied am 11.10.2013.\"   Paul Marchesi war ein angesehener Biologe und einer der profundesten Musteliden-Kenner der Schweiz. Wir sprechen seinen Angehörigen unser tiefstes Beileid aus.\ndate: 2013-11-29\n\n\n---\n\n\n\n\n<!--http://wieselundco.ch/14-news/15-paul-marchesi-ist-verstorben-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

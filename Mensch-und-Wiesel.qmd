@@ -1,0 +1,8 @@
+---
+title: "Mensch und Wiesel"
+listing:
+  contents: faszination-kleinraubtiere-mensch-wiesel
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

@@ -1,0 +1,15 @@
+{
+  "hash": "7cb65396fbbc38afc04d89a08e77d211",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Exkursion \"Wiesel & Co ziehen Bilanz\" am 25. April 2021..!'\ndescription: |\n  Es freut uns sehr, dass vor Projektabschluss noch ein letzter gemeinsamer Austausch mit einer Exkursion und anschliessendem Zmittag möglich ist! -> am Sonntag, 25. April, 9.30 bis ca. 12 Uhr am Wädenswiler Berg   \n  \n    Wir werden allen Typen von Lebensraum-Massnahmen begegnen, die unser Projekt «Wiesel & Co am Zimmerberg» zum Ziel hat. Seit 2014 wurden mehr als 450 Klein- und Grossstrukturen realisiert und acht Streuhütten in Stand gestellt. \n    \n    Wir freuen uns über eine rege Beteiligung an diesem finalen Informationsaustausch! \ndate: 2021-03-14\nimage: ExkRaum_MnKarte-sehr-hoch.jpg\n---\n\n  [Nachtrag: Zahlreiche Presseartikel zur Exkursion.](/projekt-resultate/pressespiegel/) \n\n  Was bewog die Landwirte sich zu beteiligen und wie haben die Kleinraubtiere auf die Aufwertungen angesprochen? Die gewonnenen Erkenntnisse sollen auch einen Blick für die Zukunft ermöglichen. Die Einladung richtet sich an alle beteiligten Sektoren: interessierte Bevölkerung, Landwirtschaft, Behörden, Jagd, Naturschutz, Forschung & Planung etc. \n\n  Aufgrund den herrschenden Einschränkungen ist eine Anmeldung für die Exkursion und den anschliessenden, optionalen Zmittag vorausgesetzt - Teilnehmerzahl auf 42 beschränkt. \nAuf Wiedersehen am Wädenswiler Berg!   \n\nDie Präsenzveranstaltung mit Berichterstattungen und Podiumsdiskussion am 20. März konnte leider nicht stattfinden. \n\nSchade, denn Wiesel & Co am Zimmerberg befindet sich im 7ten und letzten Jahr und wird ab Mitte 2021 nicht mehr in dieser Form aktiv sein. Um die Erkenntnisse dennoch lustvoll zu vermitteln und einen Ausblick zu wagen, werden als Ersatz für die Präsenzveranstaltungen kurze Videos geschnitten.\nDazu durften wir bereits mit 15 Beteiligten ein Interview führen. Sie dürfen mit uns gespannt sein, wie die Publikation auf unserer Website bzw. via Newsletter ausschauen wird. \n\n\n\n\n\n\n<!--http://wieselundco.ch/2-uncategorised/128-wicoz-bilanz-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

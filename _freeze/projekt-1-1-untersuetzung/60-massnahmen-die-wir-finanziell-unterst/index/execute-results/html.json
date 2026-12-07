@@ -1,0 +1,15 @@
+{
+  "hash": "385b8ddfc114af7e6516b713138c0ee4",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Was unterstützen wir auch finanziell?'\ndescription: |\n  Unsere Pilot-Massnahme zeigte Erfolg: Die erstellten Asthaufen mit Nistkammer wurden sogleich vom Iltis und dem Hermelin regelmässig besucht! \n  \n  Eine solche Struktur kann auch maschinell erstellt werden; wichtig sind letztlich Schutz, Trockenheit und beständiger Hohlraum! \n  \ndate: 2016-01-09\nimage: finanzielle_unterstuetzung.png.PNG\n---\n\n  Für die kommenden Jahre wollen wir die nützlichen Kleinraubiere mit fünf ausgewählten [Massnahmen-Typen](/Welche-Massnahmen.html) fördern. \n  \n   Können solche Elemente auf ihrem Land realisiert werden? \n  \n   Wir unterstützen Sie beratend, tatkräftig und finanziell! \n\n\n::: {.cell}\n::: {.cell-output-display}\n![](finanzielle_unterstuetzung.png.PNG){width=557}\n:::\n:::\n\n\n\n\n\n\n<!--http://wieselundco.ch/projekt/1-1-untersuetzung/60-massnahmen-die-wir-finanziell-unterstuetzen-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

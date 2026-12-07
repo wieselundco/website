@@ -1,0 +1,15 @@
+{
+  "hash": "c4d6039332292ba46f0a3fccffea9400",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Entwicklung MammaliaBox'\ndescription: |\n  Die Bachelorarbeit von Silvio Aegerter in Umweltingenieurwesen an der ZHAW Wädenswil drehte sich um die Weiterentwicklung der niederländischen 'Mostela'.\n  \n    In dem Sinne wird an der ZHAW weiterhin nach einer Modernisierung der Nachweismethodik geforscht; Weg von den Spurentunneln, die zwar effizient Resultate liefern, dessen Tinte aber zweifelhafte Substanzen enthält. \n    \n\ndate: 2020-01-01\nimage: DSC01117-schmal.jpg\n---\n   Nachdem das Projekt TubeCam 2019 eingestellt wurde, sucht man weiter nach einer funktionalen Kombination der Fotofallentechnik mit dem Anreiz der kleinen runden Öffnung, die Kleinraubtiere instinktiv anlockt. \n    \n   Beim Einsatz in der systematischen Wirkungskontrolle von Wiesel & Co am Zimmerberg [(Etappe 1)](/wirkungskontrolle/125-wk-etappe1/) hat sich die MammaliaBox als sehr feldtauglich erwiesen.\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](Poster_Bachelorarbeit_Silvio_Aegerter_100dpi.jpg){width=1656}\n:::\n:::\n\n\nAlle 10 eingesetzten Geräte\nlieferten wertvolle Bilder von Kleinsäugern und Hermelinen, wenn auch\ndie Detektabilität nicht den Wert der Spurentunnel erreichte. \n\nDie MammaliaBox wird mir herkömmlichen Fotofallen betrieben, wobei\nallerdings dessen Optik auf den nahen Brennpunkt optimiert wird.  \nBemerkenswert ist, dass Silvio Aegerter die Box so konstruierte, dass\nsie sich kompakt ins Feld transportieren und dort unkompliziert\nzusammenstecken lässt. \n\nErfahren Sie mehr auf dem Poster, das auch in der Galerie enthalten ist.\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719671434929\" title=\"MammaliaBox\"><img src=\"https://live.staticflickr.com/65535/51374542584_d29aeeecee_z.jpg\" width=\"640\" height=\"480\" alt=\"MammaliaBox\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n \n\n\n\n<!--http://wieselundco.ch/wissenschaft/externe-projekte/126-mammaliabox-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

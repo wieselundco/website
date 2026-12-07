@@ -1,0 +1,15 @@
+{
+  "hash": "cad38bfceefc2ac2f47a565929e8df72",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Einladung zur Pflanzung im Wolfbühl am 16. & 23. März'\ndescription: |\n  Stattliche 280 Meter Hecken will Landwirt Christian Hauser in Schönenberg initiieren und natürlich unterstützen wir ihn dabei.  \n  \n  An den Samstagen 16. & 23. März treffen sich Interessierte Einzelpersonen oder Familien um 9.45 Uhr im Wolfbühl 2, Schönenberg.\n    \n  Gepflanzt werden \"leichte Büsche\" aus der Forstbaumschule Rüti ZH und bei Gelegenheit ergänzen wir die Gebüschgruppen gleich mit kleinen Deckungsstrukturen.\ndate: 2019-03-08\nimage: 11_rietwies_red.jpg\n---\n\nÜbrigens wurde vor Ort ein Hermelin gesehen bei der Heckenplanung im Dezember 2018...  Wie immer gibt es begleitend einiges zu erfahren über Wiesel & Co - übrigens auch am Abend des 16. März an einem Vortrag in Schindellegi.  Um die Organisation des offerierten Zmittags zu vereinfachen, ist vorgängig eine Anmeldung erwünscht an keller@wieselundco.ch.  \n\n\n::: {.cell}\n::: {.cell-output-display}\n![](Aktionstag-VorderWiden-17-03-2018_5_red.jpg){width=334}\n:::\n:::\n\n\n\n\n\n\n<!--http://wieselundco.ch/2-uncategorised/113-pflanzung-wolfbuehl-maerz2019-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

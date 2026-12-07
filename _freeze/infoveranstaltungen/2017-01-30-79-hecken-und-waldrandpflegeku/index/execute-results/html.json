@@ -1,0 +1,15 @@
+{
+  "hash": "992c605d1b8df09642b0f42533204db0",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Erfreuliche Beteiligung am Hecken- und Waldrandpflegekurs'\ndescription: |\n  Der Einladung von den vier Organisatoren (Forstrevier linkes Seeufer/Höhronen, Obstgartenprojekt Horgen-Wädenswil, Vernetzungsprojekt Horgen-Wädenswil, Wiesel & Co. am Zimmerberg) folgten zu unserer Freude 32 InteressentInnen, so dass der Kurs in Vollbesetzung von Statten ging.  \n  \n    Die Waldränder und verschiedenen Heckentypen im Bereich der Weiden auf dem Hof von Esther Scherz in der Aahalden sorgten für ein perfektes Terrain für den Kurs vom 25. Januar 2017. \ndate: 2017-01-30\nimage: titelbild.PNG\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](2017-01-255.56.44_red.jpg){width=600}\n:::\n:::\n\n\nGeübt wurde eingangs die Ansprache der diversen Gehölzstrukturen mit dem\nZiel, den Pflegeauftrag zu formulieren. \n\nAn der Wärme im Hofraum des Schluchtalhofs sahen sich die Teilnehmenden\nmit der grossen Bandbreite von Informationen des kurseigenen Dossiers\nkonfrontiert: Stichworte wie agronomische Funktion, Pflanzplanung,\nKrautsaum, Persönliche Schutzausrüstung und Kopfweide wurden illustriert\nund in den Zusammenhang mit Hecken und Waldrändern gestellt. \n\nDer Nachmittag hatte dann die Umsetzung der Pflegeaufträge zum Ziel.\nEifrig und sorgfältig wurde Licht in die Hecken gebracht,\nlangsamwachsende Straucharten begünstigt, Weiden geköpft und\nAststrukturen mit Nistkammer erstellt. \n\nViele Rückmeldungen liessen auf einen gelungenen Tag mit regem\nErfahrungsaustausch und positiven Lernerlebnissen schliessen.  Wir\nsprechen unseren Dank aus für die engagierte Teilnahme der Bauern,\nUnterhaltsteams der Gemeinden Horgen und Wädenswil, Naturschützern und\nallen weiteren Beteiligten inkl. GrundeigentümerInnen!\n\nEinige Impressionen zum winterlich-nebligen Kurstag mit sonnigen\nGemütern:\n\n<!-- {gallery}fotos/Heckenkurs\\_20170125{/gallery}<spanstyle=\"font-size: 12.16px;\">n</span> -->\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719600597964\" title=\"Heckenkurs_20170125\"><img src=\"https://live.staticflickr.com/65535/51341441930_3d8666f005.jpg\" width=\"640\" height=\"480\" alt=\"Heckenkurs_20170125\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n\n\n<!--http://wieselundco.ch/2-uncategorised/79-hecken-und-waldrandpflegekurs-brachte-erfreuliche-rueckmeldungen-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

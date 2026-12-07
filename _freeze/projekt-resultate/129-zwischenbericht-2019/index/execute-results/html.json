@@ -1,0 +1,15 @@
+{
+  "hash": "a5370366293881ea3da97e862129153c",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Zwischenbericht Ende 2019'\ndescription: |\n  Bis Ende 2019 konnten die meisten Projektziele deutlich übertroffen werden. Beispielsweise sind schon ca. 450 statt total 300 projektierte Klein- und Grossstrukturen realisiert!\n   \n  Überzeugen Sie sich selbst anhand der  Fakten und Impressionen und wagen sie mit uns einen Rück- und Ausblick. \ndate: 2020-01-23\nimage: Zwbericht19_Deckblatt.jpg\n---\n\nDie letzten 18 Monate fokussieren sich auf die Instandstellung von Feldscheunen und die Erstellung von Gross-Strukturen. \n  \n  Ebenso wird auf eine nachhaltige Anschlusslösung für die regionale Natur- und Landschaftsförderung hingearbeitet.\n  \n[Download Zwischenbericht 2019](Zwischenbericht_WiCoZ_2019.pdf)\n\n<style>.embed-container { position: relative; padding-bottom:56.25%; height:0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%;}</style><div class='embed-container' data-page-width='453' data-page-height='640' id='ypembedcontainer' ><iframe   src=\"https://www.yumpu.com/de/embed/view/b5CXhx0S3Hqg6kVQ\" frameborder=\"0\" allowfullscreen=\"true\"  allowtransparency=\"true\"></iframe><br><a href=\"https://www.yumpu.com/de/document/view/65122537/zwischenbericht-2019-wiesel-co-am-zimmerberg\" title=\"Zwischenbericht 2019 Wiesel & Co am Zimmerberg\" target=\"_blank\">Zwischenbericht 2019 Wiesel & Co am Zimmerberg</a></div><script src='https://players.yumpu.com/modules/embed/yp_r_iframe.js' ></script>\n\n\n\n\n\n\n<!--http://wieselundco.ch/projekt/resultate/129-zwischenbericht-2019-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

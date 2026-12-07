@@ -1,0 +1,15 @@
+{
+  "hash": "3092c32e759574a79bbc81259852dadd",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Instandstellung von Feldscheunen gestartet'\ndescription: |\n  Wiesel & Co am Zimmerberg unterstützt Besitzer von Feldscheunen finanziell, ideell und wo möglich auch handwerklich, wenn sie beabsichtigen ihre traditionelle Streuhütte oder ein vergleichbares Objekt baulich zu unterhalten. Dachschäden, sich senkende Fundamentsteine und Einwachsen von Gehölzen führen in wenigen Jahren zu Schäden, die diese kleinen Objekte bald substanziell betreffen. \n  \n  Im Frühjahr 2017 konnten erste Sanierungen starten. \n  \n  Sehen Sie dazu erste Impressionen und erfahren sie die Gründe für das Engagement der Besitzer und unseres Projekts. \ndate: 2017-03-15\nimage: Hinterberg_Sanierung.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](Hinterberg_Sanierung_6.jpg){width=2064}\n:::\n:::\n\n\nDer Wert der Zimmerberglandschaft besteht zu einem wichtigen Teil aus\nder Kulturlandschaft, die der Mensch geschaffen hat. Waldungen, Weiden,\nviele weitere Landschaftselemente wie auch Rietwiesen und ihre\nFeldscheunen erfreuen unser Auge und bieten Lebensraum für eine reiche\nTier- und Pflanzenwelt. Kleinraubtieren bieten die kleinen\nlandwirtschaftlichen Gebäude Schutz vor eisigen Wintertagen, Deckung vor\nGreifvögel, eine interessante Jagdnische u.a. \n\nDer Vergleich zwischen Dufourkarte und aktueller Landeskarte zeigt: Nur\nein kleiner Prozentsatz solcher Gebäude ist bis heute erhalten\ngeblieben. Auch wenn Wiesel & Co am Zimmerberg das Rad der Zeit nicht\nzurückdrehen kann und will - der Erhalt der letzten Feldscheunen am\nZimmerberg erscheint uns wertvoll. Denn jene Feldscheunen, die heute\nabgerissen werden oder zerfallen verschwinden für immer aus der\nLandschaft. \n\n[Hintergründe zur Sanierung von\nFeldscheunen.](/projekt-massnahmen/62-wir-unterstuetzen-die-instanstellung-/) \n\n<!-- {gallery}fotos/Feldscheunen/Sanierungen/Hinterberg2016\\_7{/gallery} -->\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719611397442\" title=\"Hinterberg2016_7\"><img src=\"https://live.staticflickr.com/65535/51341174139_0a2e069c20_z.jpg\" width=\"640\" height=\"480\" alt=\"Hinterberg2016_7\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n\n\n<!--http://wieselundco.ch/projekt/resultate/94-feldscheunen-sanierung-2016-7-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

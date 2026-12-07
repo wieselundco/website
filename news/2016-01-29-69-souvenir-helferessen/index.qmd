@@ -1,0 +1,30 @@
+---
+title: 'Souvenir Helferessen'
+description: |
+  Vor dem wunderschönen Atelier Hinterrüti fand sich am 3. Juli ein aufgewecktes Grüppchen ein. Allesamt Menschen, die sich im bisherigen Verlauf des Projekts engagiert haben. Folgend einige Beispiel für ihr Engagement: Mitwirken bei Standaktionen, Exkursionen und Infoveranstaltungen. Tatkräftiges Anpacken beim Erstellen von Asthaufen für Kleinraubtiere. Betreuen von Spurentunneln, um festzustellen, ob die Massnahmen für Kleinraubtiere attraktiv sind.
+date: 2016-01-29
+image: IMG_0899.JPG
+---
+
+
+
+Als Dankeschön durften alle ein feines Nachtessen geniessen und ein
+Präsent in Form eines regionalen Hofprodukts in Empfang nehmen.
+
+Wir freuen uns auf ein Wiedersehen und ein anhaltendes Engagement aller
+Beteiligten!
+
+Die Trägerschaft bedankt sich herzlich bei allen Beteiligten und auch
+den [Sponsoren](/ueber-uns/7-partner/)!
+
+<!-- {gallery}fotos/2015\_07\_03\_Helferessen{/gallery}-->
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/193617721@N08/albums/72157719595771639" title="2015_07_03_Helferessen"><img src="https://live.staticflickr.com/65535/51337282442_36c5c06383_z.jpg" width="640" height="480" alt="2015_07_03_Helferessen"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+```{r,results='asis', echo = FALSE}
+
+
+
+```
+
+<!--http://wieselundco.ch/14-news/69-souvenir-helferessen-->

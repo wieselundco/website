@@ -1,0 +1,15 @@
+{
+  "hash": "65552b91a3b641b245c317f30035bdc0",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Gross-Strukturen im Bereich von Gittermasten'\ndescription: |\n  Eine extensiv bewirtschaftete Fläche ab einer Are Grundfläche, die mit mindestens 2 unterschiedlichen Deckungstypen strukturiert ist, kann gemäss unserem Bonus-System als Gross-Struktur gelten. \n  \n    Oftmals sind nicht nur ökologische, sondern auch betriebswirtschaftliche Aspekte entscheidend, ob solch eine Massnahme realisiert werden kann. Wo bereits Bewirtschaftungshindernisse bestehen, wird die Anlage aus der betrieblichen Sicht eher gutgeheissen. \n    \n    Unser Ziel sind Pilotmassnahmen nach folgendem Prinzip: \ndate: 2021-01-09\nimage: 2021-03-02_100045_1000px.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](2020-11-18_115141_1500px.jpg){width=750}\n:::\n:::\n\n\nDie aufwändig zu bewirtschaftenden Kleinflächen um die Stelen sollen deutlich\nextensiviert und mit unterschiedlichen Elementen strukturiert werden. Was\nerlaubt ist, regeln einige Netzbetreiber in schriftlichen Dokumenten, so\nz.B. die swissgrid und die Elektizitätswerke der Stadt Zürich (EWZ).\n\n  Und so konnten dank der unkomplizierten Zusammenarbeit mit den erwähnten Netzbetreiberinnen in der Schlussphase des Projekts noch [zwei Pilotmassnahmen realisiert werden.](/projekt-resultate/133-erste-mast-strukturen/)\n\nDie jeweilige Lage des Mastens zur Bewirtschaftungsrichtung,\nParzellengrenze, Topografie etc. sind ebenso massgeblich für die\nAusgestaltung wie die Aspekte der Arten- bzw. Biotopförderung. \n\nDie Freileitungen von Stromnetzbetreiber queren nicht nur die Landschaft\ndes Zimmerbergs über viele Kilometer Strecke. Alleine im Südteil des\nBezirks Horgen stehen rund 30 Gittermasten in regelmässigen, linearen\nAbständen. Deshalb sehen wir in den Gross-Strukturen bei Gittermasten\noder vergleichbaren Bewirtschaftungshindernissen ein grosses Potential\nfür Trittsteinbiotope im Sinne der <a href=\"https://www.oekologische-infrastruktur.ch/\" target=\"_blank\">Ökologischen\nInfrastruktur.</a> \n\nBereits sind auch in anderen Regionen Projekte mit derselben Absicht\ngestartet, <a href=\"https://www.pronatura.ch/de/gelbbauchunken-unter-strommasten\" target=\"_blank\">z.B. jenes von Pro\nNatura</a>.\n\n \n\n \n\n\n\n<!--http://wieselundco.ch/projekt/massnahmen/132-gross-struktur-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,17 @@
+---
+title: 'Videoclip zum Konzept'
+description: |
+   Sehen Sie hier den professionellen Videoclip zum Projekt TubeCam! 
+date: 2017-03-05
+---
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/r5h00LSAyMc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+```{r,results='asis', echo = FALSE}
+
+
+
+```
+
+<!--http://wieselundco.ch/wissenschaft/tubecam/84-konzept-->

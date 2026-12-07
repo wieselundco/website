@@ -1,0 +1,8 @@
+---
+title: "Beobachtungen"
+listing:
+  contents: mithelfen-anpacken-beobachtung
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

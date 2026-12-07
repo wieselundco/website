@@ -1,0 +1,8 @@
+---
+title: "Unsere Zielarten"
+listing:
+  contents: faszination-kleinraubtiere-unsere-leitarten
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

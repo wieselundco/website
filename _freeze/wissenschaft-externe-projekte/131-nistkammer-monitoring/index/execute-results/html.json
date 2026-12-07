@@ -1,0 +1,15 @@
+{
+  "hash": "874205ace365ffe99f809de059609053",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Einzigartiges Nistkammer-Monitoring'\ndescription: |\n  Auf dem Campus Grüental der ZHAW Wädenswil entstanden dank einer experimentellen Installation einzigartige Bilder vom Innenleben eines Asthaufens. Dass Asthaufen mit Nistkammern attraktive Unterschlüpfe für Wiesel & Co sind, ist unbestritten. Aber was darin vorgeht, entzieht sich i.d.R. unserem Auge. \n  \n    Nun konnten während 17 Monaten über 10'000 Besuche diverser Tierarten im Zentrum eines Asthaufens fotografisch dokumentiert werden. Zeitraffer zeigen erstaunliche Verhaltensweisen.\ndate: 2021-01-01\nimage: 07260411-korr-hochf.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](schema_Nistkammer-Monit-2.jpg){width=385}\n:::\n:::\n\n\nEiner dieser Zeitraffer ist auf <a href=\"https://www.youtube.com/channel/UC3WA9IQb1p8hvPwSAHeefSQ\" target=\"_blank\">unserem\nyoutube-Kanal</a> \nzu sehen. Es zeigt ein Hermelin im Innern des Asthaufens (Nistkammer),\nwo zusätzlich ein Nistkasten (Typ \"Erminea\") integriert wurde. <a href=\"https://youtu.be/L8GTrNWflxA?list=PLilD7MYfI8xV9aLwFoTxpKfjO3Da2a8Nh&t=223\" target=\"_blank\">Ab\nMinute 3:45 ist das Spiel mit einer erbeuteten Wühlmaus\ndokumentiert.</a> \n\nFür das Experiment von April 2017 bis Juli 2018 diente ein Asthaufen auf\ndem Campus Grüental der ZHAW. \n\n<span class=\"fontstyle0\">Die Fotofalle registrierte die höchste Anzahl\nBesuche (1669 Bildserien) im Monat Oktober, ziemlich genau sechs Monate\nnach der Erstellung. Tageszeitlich suchten die warmblütigen Besucher den\nAsthaufen über alle Jahreszeiten in den Abendstunden (17–22 Uhr) am\nhäufigsten auf. </span>\n\nWelcher Anteil der registrierten Besuche lediglich Fehlauslösungen\nwaren, konnte aufgrund der grossen Datenmenge nicht genau bestimmt\nwerden. Stichproben zeigten jedoch, dass es sich in den meisten Fällen\ntatsächlich um Tierbesuche handelte.\n\n[Erfahren Sie im zweiseitigen Bericht](Nistkastenmonitoring_iunr-magazin-02-2020.pdf)\n ausserdem die\nHintergründe des Versuchs, welche Tierarten dokumentiert wurden etc.\n\nGratulation dem Forscher- und Unterhaltsteam im Grüental für diese\nspannende Errungenschaft und viel Erfolg bei der Weiterentwicklung!  \n[Wir hatten uns übrigens schon einmal von den Geschehnissen im Grüental\nfaszinieren\nlassen. ](/faszination-kleinraubtiere-mensch-wiesel/115-vernetzungsideen/)\n\n![](https://user-images.githubusercontent.com/49158554/129122587-16d571e0-653f-4f58-bf06-858a13f21b37.jpg)\n\n\n \n\n \n\n \n\n \n\n\n\n<!--http://wieselundco.ch/wissenschaft/externe-projekte/131-nistkammer-monitoring-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

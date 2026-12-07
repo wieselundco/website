@@ -1,0 +1,15 @@
+{
+  "hash": "b51b20366a7930026ccb1f0d2cc4dfd9",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Untersuchung der Nutzung unterschiedlich strukturierter Lebensräume durch Kleinmusteliden und Schläfer'\ndescription: |\n  Im Rahmen seiner Bachelorarbeit hat ein Student der ZHAW Wädenswil untersucht, wie oft Kleinmusteliden und Schläfer in unterschiedlich strukturierten Lebensräumen vorkommen. Dabei galt es die Hypothese zu belegen, dass strukturgebundene kleinere Säugetiere in stark fragmentierten und isolierten Lebensräumen oft fehlen.\ndate: 2017-03-05\nimage: engelerpng.png\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](engelerpng.png){width=372}\n:::\n:::\n\n\nDer Druck auf unsere Landschaft mit ihren Lebensräumen nimmt wegen der\nzunehmenden Bevöl-kerungsdichte und deren Bedarf an Fläche stark zu. Oft\nwerden wertvolle Lebensräume durch den Bau von Strassen, Eisenbahnlinien\noder Siedlungen getrennt und eine Vernetzung verunmöglicht. Die\nübrigbleibenden Lebensräume sind zudem oft intensiv genutzt und sehr\nstrukturarm (Holzgang et al. 2001).\n\nDiesem Umstand des Strukturverlustes soll mit der Erhaltung sowie\nNeuschaffung von wertvollen Lebensräumen Abhilfe geschaffen werden. Bei\nzukünftigen Eingriffen in die Lebensräume soll man sich bewusst werden,\nwelche Strukturen für die Erhaltung von Kleinmusteliden- und\nSchläferarten notwendig sind. Das Ziel der Bachelorarbeit war es\ndeshalb, zu untersuchen wie häufig Kleinmusteliden und Schläfer in den\nunterschiedlich strukturierten Lebensräumen des Untersuchungsgebietes\nvorkommen.\n\n\n\n<!--http://wieselundco.ch/wissenschaft/externe-projekte/91-untersuchung-der-nutzung-unterschiedlich-strukturierter-lebensraeume-durch-kleinmusteliden-und-schlaefer-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

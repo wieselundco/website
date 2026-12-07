@@ -1,0 +1,15 @@
+{
+  "hash": "805cb6c6d41b4bf07d4d1a9382dedb02",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Neues Faltblatt'\ndescription: |\n  Unsere \"Visitenkarte\" kommt frisch aus der Presse. Ein Faltblatt, das über das Projekt informiert, Die Zielarten vorstellt und Ihnen die Möglichkeit gibt, uns unkompliziert & bequem Ihre Kleinraubtier-Beobachtungen zu melden. \n  \n    Aber sehen Sie selbst! \n    \ndate: 2014-01-29\nimage: faltblatt.png\n---\n\n\n  \n<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/N4trSo8Vvps\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n\n\n\n<!--http://wieselundco.ch/14-news/18-unser-faltblatt-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

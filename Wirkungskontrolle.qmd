@@ -1,0 +1,8 @@
+---
+title: "Wirkungskontrolle"
+listing:
+  contents: wirkungskontrolle
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

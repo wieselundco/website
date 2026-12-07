@@ -1,0 +1,15 @@
+{
+  "hash": "7a6b284bc77756037da9994f1a7386ad",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Motivation'\ndescription: |\n  Im Zentrum dieses Naturschutzprojekts standen die Arten Hermelin, Mauswiesel und Iltis, die zur Familie der Marderartigen gehören. \n\n  Die genannten Arten sind im Schweizer Mittelland nach einheitlicher Beurteilung von Fachleuten in den letzten Jahrzehnten deutlich zurückgegangen. Iltis und Mauswiesel werden sogar auf der Roten Liste der gefährdeten Tierarten der Schweiz als verletzlich aufgeführt. Sichere Daten über die Bestände und deren Entwicklung fehlen allerdings. \n  \n  \ndate: 2014-01-25\nimage: https://user-images.githubusercontent.com/49158554/129086886-0c180de4-7094-4dc0-aeeb-7806cfdac47c.jpg\n---\n\n\n![](https://user-images.githubusercontent.com/49158554/129087253-f0971222-f391-48bb-a56e-068e1fa27c7a.jpg)\n\n  Der Bezirk Horgen bietet als Projektperimeter mit seiner graslandbasierten Landwirtschaft den Zielarten grundsätzlich gute Voraussetzungen.\n\n  [Förderung? Warum eigentlich?](Plakat Gefährdung.pdf)\n\n  Damit der potentiellen Gefährdung von Wiesel & Co mehr Beachtung\ngeschenkt wird, wurde vor rund 10 Jahren die Organisation [Wieselnetz\n(WIN)](http://www.wieselnetz.ch) ins Leben gerufen, die mittlerweile\neine Stiftung verkörpert.\n\n\nFür\ndie Kleinraubtiere im Bezirk Horgen ist von Gesetzes wegen die\nFischerei- und Jagdverwaltung des Kantons Zürich zuständig. Dass die\nTiere nicht jagdbar sondern geschützt sind, mag ein Grund dafür sein,\nweshalb diesen Tieren nur sehr wenig Beachtung geschenkt wird. Wiesel &\nCo sind ebenso wenig im Fokus der Fachstelle für Naturschutz des Kantons\nZürich, da es sich nicht um prioritäre Arten handelt und auch sonst dazu Aufträge und Mittel fehlen.\n\n\nAus\ndiesem Grund brauchte es das vorliegende Projekt. Es widmete sich einer\nArtengruppe, die durch die aktuelle Entwicklung der Landschaft gefährdet\nist.\n\n\nWiesel\n& Co am Zimmerberg konnte beim Verfolgen der Ziele auf die Erfahrungswerte\ndes Naturschutzvereins Schönenberg mit ihrem 2012 erfolgreich\nabgeschlossenen [Wieselförderprojekt der Gemeinde\nSchönenberg](/projekt-ausgangslage/11-das-wieselfoerderprojekt-der-gemeinde/) bauen. Beispielsweise bei der Projektierung\nund dem Umgang mit Instrumenten zur Wirkungskontrolle kann die\nTrägerschaft somit die Arbeit des NV Schönenberg auf bereits hohem\nNiveau weiterentwickeln.\n\n\n\n<!--http://wieselundco.ch/projekt/ausgangslage/2-motivation-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

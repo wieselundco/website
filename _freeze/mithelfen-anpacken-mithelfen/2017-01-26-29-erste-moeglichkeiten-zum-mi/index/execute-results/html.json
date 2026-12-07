@@ -1,0 +1,15 @@
+{
+  "hash": "8aa2681c8d8e514341de59e8cb39ee31",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Erste Möglichkeiten zum Mitwirken im Winter 2017'\ndescription: |\n  Heuer feiern wir einen der kältesten Januare seit Messbeginn. Dies sorgt einerseits für kalte Ohren, aber auch für beste Verhältnisse zur bodenschonenden Holzerei. Und auch das weisse Winterfell des Hermelins kann seine volle  Wirkung entfalten.  \n  \n  Wir vom Projekt Wiesel & Co am Zimmerberg erfreuen uns ob dem anfallenden Astmaterial und errichten an ausgewählten Standorten Asthaufen, so dass die Kleinraubtiere schützende Orte zum Versteck und zur Jungenaufzucht finden. \n    \n  Die ersten beiden Aktionstage finden an den Samstagen vom 4. und 11. Februar statt.  \ndate: 2017-01-26\nimage: natur-portrait.de-daniel_hoeher.jpg\n---\n\nWir freuen uns über ihr Mitwirken bei der Aufwertung dieser Naturräume!\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](natur-portrait.de-daniel.jpg){width=540}\n:::\n:::\n\n\n\n\n\n\n<!--http://wieselundco.ch/14-news/29-erste-moeglichkeiten-zum-mitwirken-im-winter-2017-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

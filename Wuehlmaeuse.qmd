@@ -1,0 +1,8 @@
+---
+title: "Wühlmäuse im Griff?"
+listing:
+  contents: faszination-kleinraubtiere-wuehlmaeuse
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

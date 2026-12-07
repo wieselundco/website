@@ -1,0 +1,15 @@
+{
+  "hash": "f62dbbb5cd14112c23ede0fa37eb5cc0",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Ihr Team in Aktion'\ndescription: |\n  Im Winterhalbjahr bot Wiesel & Co am Zimmerberg Aktionstage exklusiv für Teams an.  \n  \n  Für Gruppen (z.B. Mitarbeiter von Unternehmen), die Ihre Gemeinschaft einmal anders erleben möchten, bot die tatkräftige Lebensraumaufwertung im Bezirk Horgen eine ideale Gelegenheit. Wir gignen auf die jeweiligen Bedürfnisse ein und fanden für  den geeigneten Aktionsort.\n    \n  Welche Gründe sprachen für das Angebot von Wiesel & Co am Zimmerberg?. \ndate: 2020-04-08\nimage: Team_in_Aktion_WiCoZ.JPG\n---\n\nFür Gruppen (z.B. Mitarbeiter von Unternehmen), die Ihre Gemeinschaft einmal anders erleben möchten, stellt die tatkräftige Lebensraumaufwertung im Bezirk Horgen eine ideale Gelegenheit dar.\n\nFür viele Menschen findet der Alltag in Gebäuden statt, öfters vor dem Computer. So auch bei Ihnen?\n\nWünschten Sie sich einen Tag mit Ihren KameradInnen unter freiem Himmel? \n\nMit Wiesel & Co am Zimmerberg ist dies möglich und gleichzeitig schaffen Sie mit Ihren eigenen Händen wertvolle Verstecke und Nistmöglichkeiten für Kleinraubtiere.\n\nTauchen Sie ein in die Lebenswelt von Wiesel & Co, nutzen Sie den Raumwechsel und schöpfen Sie im Feld Inspiration & Lust für die weitere Gemeinschaft im Team.\n\nDas Angebot für solche gemeinsame \"Wieselwerke\" ist in der Regel in den Monaten November bis März möglich. Wir gehen auf Ihre Bedürfnisse ein und finden für Ihr Team den geeigneten Aktionsort. \n\n\n\n\n\n\n<!--http://wieselundco.ch/mithelfen-anpacken/mithelfen/75-teamtraining-mit-wiesel-co-am-zimmerberg-2-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

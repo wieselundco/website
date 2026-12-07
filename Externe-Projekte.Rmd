@@ -1,4 +1,0 @@
----
-title: "Externe Projekte"
-listing: wissenschaft-externe-projekte
----

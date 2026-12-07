@@ -1,0 +1,15 @@
+{
+  "hash": "6e7d368985924c754fdde05d5ecf517a",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Gemischtes Doppel'\ndescription: |\n  Vor einigen Jahren konnte Familie Baruffol in Kilchberg mehrere Wiesel sichten. Lesen Sie selbst die Geschichte einer erstaunlichen Beobachtung von Wieseln.\ndate: 2014-01-27\nimage: Frau_Baruffol.jpg\n---\n\nWiesel & Co, Interview mit Martha Baruffol, Kilchberg  \n  \nMartha Baruffol, Wann haben Sie die Wiesel erstmals beobachtet?  \n  \n*Das war vor gut 25 Jahren. Damals spielte noch unsere ganze Familie\nTennis. Wir waren also oft  im Gebiet Chirchmoos dort wo auch die\nTennisplätze sind.*\n\n<img src=\"Wasserrinne_43_66_80.jpg\" style=\"width: 400px;\">\n\n  \nWie genau haben sich die Wiesel gezeigt?  \n  \n*Während die Kinder Tennis spielten, lugten plötzlich die Köpfchen von\ndrei kleinen Wieseln aus der Wasserrinne am Rand des Spielfelds. Sie\nsprangen hinaus und hinein und  rannten auf dem Platz den Bällen nach.\nEs waren drei kleinere, also Junge und ein oder zwei Erwachsene.*\n\n  \nWas haben Sie dabei empfunden? Freude, Verwunderung oder vielleicht\nÄrger?  \n  \n*Grosse Freude. Meine Tochter hiess damals nämlich in der Pfadi Wiesel.\nIch habe mich also ganz besonders gefreut über das zufällige\n„Zusammenspiel der zwei-und vierbeinigen Wiesel“.*  \n  \nWar dies eine einmalige Beobachtung?  \n  \n*Nein. Während wir Eltern unseren Kindern beim Spielen zuschauten\nzeigten sich die Tierchen noch mehrmals in den folgenden Wochen.*  \n  \nHaben Sie später noch einmal eine Wieselbeobachtung gemacht?  \n  \n*Nein, leider nicht. Aber mein Mann hat im Jahr 2008 noch einmal ein\nWiesel an diesem Ort gesichtet.*  \n  \nSie spielen immer noch aktiv Tennis. Werden Sie dabei auch in Zukunft\nAusschau nach den sympathischen Räubern halten?  \n  \n*Ja, auf jeden Fall. Ich werde ausserdem die Mitlglieder und den\nPlatzwart bitten, allfällige Beobachtungen zu melden.*  \n  \nIch bedanke mich ganz herzliche für dieses Gespräch und wünsche Ihnen\nnoch viele vergnügliche „gemischte Doppel“.  \n  \nInterview: Susanne Heusser\n\n \n\n\n\n<!--http://wieselundco.ch/faszination-kleinraubtiere/mensch-wiesel/8-gemischtes-doppel-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "97e084a6a13ac99523c4a704d6eb6970",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Die Familie der \"Marderartigen\"'\ndescription: |\n  Zu den in der Schweiz lebenden Vertretern der Familie der Marderartigen (Mustelidae) gehören nebst unseren Zielarten Hermelin (Mustela erminea), Mauswiesel (Mustela nivalis) und Iltis (Mustela putorius) auch der Dachs (Meles meles), der Steinmarder (Martes foina) und der Baummarder (Martes martes). In der Schweiz ausgestorben sind Fischotter (Lutra lutra) und Europäischer Nerz (Mustela lutreola), wobei ersterer sich aktuell wieder ausbreitet.\ndate: 2014-01-15\nimage: 3_Martes_martes.jpg\n---\n\n\n\nSie alle sind Raubtiere, charakterisiert durch frontal augerichtete\nAugen, einen muskulösen Körper, ihr Gebiss mit Reisszähnen und\nhauptsächlich fleischliche Nahrung.\n\nKurze, aussagekräftige Porträts der Arten gibt <a href=\"https://apps.wildtier.ch/mammals/\" target=\"_blank\">\ndie Wildtier-App (unter Raubtiere)</a>.\n\nKönnen Sie die Bilder in der Galerie den verschiedenen Marderartigen zuordnen? Es sind\nalle in der Schweiz bis anhin überlebenden Arten vertreten.\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719682184987\" title=\"Marderartige\"><img src=\"https://live.staticflickr.com/65535/51373796686_a8c5c24048_w.jpg\" width=\"640\" height=\"480\" alt=\"Marderartige\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n\n\n<!--http://wieselundco.ch/faszination-kleinraubtiere/unsere-leitarten/13-die-familie-der-marderartigen-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

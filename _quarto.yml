@@ -1,0 +1,64 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - _redirects
+
+website:
+  title: "Wiesel & Co am Zimmerberg (2014 - 2021)"
+  description: "Wiesel & Co am Zimmerberg"
+  site-url: https://wieselundco.netlify.app/
+  favicon: Wiesel_Logo_RGB_zugeschnitten_square.png
+
+  navbar:
+    logo: Wiesel_Logo_RGB_zugeschnitten_400px.png
+    left:
+      - text: "Das Projekt"
+        menu:
+          - text: "Ausgangslage und Ziele"
+            href: Ausgangslage-und-Ziele.html
+          - text: "Resultate"
+            href: Resultate.html
+          - text: "Wirkungskontrolle"
+            href: Wirkungskontrolle.html
+          - text: "Bonus System"
+            href: Bonus.html
+      - text: "Wissenschaft"
+        menu:
+          - text: "TubeCam"
+            href: TubeCam.html
+          - text: "Wiesel & Co Projekte"
+            href: Wiesel-und-Co-Projekte.html
+          - text: "Externe Projekte"
+            href: Externe-Projekte.html
+      - text: "Förderung"
+        menu:
+          - text: "Welche Massnahmen?"
+            href: Welche-Massnahmen.html
+          - text: "Praktischer Naturschutz"
+            href: Anpacken.html
+          - text: "Wühlmäuse im Griff?"
+            href: Wuehlmaeuse.html
+          - text: "Infoveranstaltungen"
+            href: Infoveranstaltungen.html
+      - text: "Faszination Kleinraubtiere"
+        menu:
+          - text: "Unsere Zielarten"
+            href: Unsere-Zielarten.html
+          - text: "Mensch und Wiesel"
+            href: Mensch-und-Wiesel.html
+          - text: "Beobachtungen"
+            href: Beobachtungen.html
+      - text: "Über uns"
+        href: Ueber-uns.html
+      - text: "News"
+        href: News.html
+
+format:
+  html:
+    theme: default
+    css: styles.css
+    toc: false
+
+execute:
+  freeze: auto

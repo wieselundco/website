@@ -1,4 +1,0 @@
----
-title: "Ausgangslage und Ziele"
-listing: projekt-ausgangslage
----

@@ -1,0 +1,15 @@
+{
+  "hash": "5a014838eaaec4f5dbb4f3f0410536a5",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Wieselwerk mit Schulklassen'\ndescription: |\n  Wiesel & Co am Zimmerberg bot Schulklassen ein systemisches Lernfeld direkt vor der Haustür. \n  \n    Handwerkliches Geschick, Austausch mit Bauern und ihren Betrieben, Beziehung zur Natur, Teamfähigkeit, wildtierbiologisches Verständnis, Erfolgserlebnisse in ungewohnten Handlungsfeldern ... - all diese zum Teil essentiellen Erlebnisse und Fähigkeiten konnten mit einem Wieselwerk gefördert und miteinander in Verbindung gebracht werden. \n     \n\ndate: 2020-06-05\nimage: 2018-03-26-13.17.29_red.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](P8160049_adjust_snipe.jpg){width=1238}\n:::\n:::\n\n\nDie folgenden Fotos zeigen Wieselwerke mit Schulklassen verschiedener\nAltersstufen. \n\n<!-- {gallery}fotos/WieselwerkeBis17-18{/gallery} -->\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719653759135\" title=\"WieselwerkeBis17-18\"><img src=\"https://live.staticflickr.com/65535/51340668708_63e0a15403.jpg\" width=\"640\" height=\"480\" alt=\"WieselwerkeBis17-18\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\nBesonders wertvoll ist, wenn die SchülerInnen den vielfältigen Feldtag\nnach einigen Monaten mit einem erneuten Besuch vor Ort vertiefen können.\nBei dieser Gelegenheit können sie darauf zurückblicken, was\nsie geleistet und bewirkt haben. Z.B. lohnt sich der Versuch, die Spuren\nund Fotos von inzwischen erfolgten Wildtierbesuchen zu bestimmen und\ndiskutieren. \n\nGemäss unserer Projektierung war dieses seriöse\nUmweltbildungsangebot nicht kostenlos. Für Schulklassen richtete sich\nder Preis nach der Hälfte der effektiven Kosten. Erfreulich war, dass\nwir auch für enge Budgetverhältnisse stets zufriedenstellende Lösungen\nfinden konnten. Und was für Lehrpersonen zwischendurch auch willkommen\nsein dürfte: Sie können die Organisation fast vollständig dem\neingespielten Team von Wiesel & Co am Zimmerberg überlassen. Die\nLeitungspersonen bringen viel Empathie sowie pädagogisches\nund landwirtschaftliches Knowhow mit und bieten damit\nerlebnisreiches Lernen in einem echten (Arbeits-)Umfeld.\n\nSie wünschen Erfahrungsberichte aus dem Berufskollegium? Die Klassenlehrpersonen Karin Wildberger (karin.wildberger*_at_*oswaedenswil.ch) vom Schulhaus Fuhr und Tom Künsch (thomas.kuensch*_at_*oswaedenswil.ch) vom Schulhaus Rotweg (beide Oberstufe Wädenswil) geben gerne Auskunft über ihre Wieselwerk-Erfahrungen.\n\n\n\n<!--http://wieselundco.ch/mithelfen-anpacken/mithelfen/108-wieselwerk-mit-schulklassen-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

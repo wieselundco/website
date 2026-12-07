@@ -1,0 +1,16 @@
+---
+title: "Wiesel & Co am Zimmerberg"
+---
+
+<figure>
+<img src="https://user-images.githubusercontent.com/49158554/128779892-9b2bafca-513e-4ecc-b32b-5f3f08b461f1.jpg" alt="Iltis" id="ltis">
+<figcaption>
+Foto von Susanne Heusser
+</figcaption>
+</figure>
+
+<p style="font-size: x-large; text-align: center;">Das Projekt im Bezirk Horgen ZH war von 2014 bis 2021 aktiv.</p>
+
+<p style="font-size: x-large; text-align: center;">Unser Knowhow stellen wir gerne zur Verfügung.</p>
+
+<img src="Wiesel_Logo_RGB_zugeschnitten_400px.png" alt="Logo">

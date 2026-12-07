@@ -1,0 +1,8 @@
+---
+title: "TubeCam"
+listing:
+  contents: wissenschaft-tubecam
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

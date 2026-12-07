@@ -1,0 +1,15 @@
+{
+  "hash": "b8e3050d132dd2043f0f497a77cfd62c",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Warum hilft meine Beobachtungs-Meldung?'\ndescription: |\n  Verlässliche Daten über die Kleinraubtier-Bestände und ihre Entwicklung fehlen schweizweit. \n  \n    Selbst die Verbreitungskarten, die das Centre Suisse de Cartographie de la Faune (www.cscf.ch) anhand den vorhandenen Daten zeigt, sind mit Vorsicht zu geniessen. Offensichtlich beeinflussen regionale Erhebungen die zitierten Verbreitungskarten so stark, dass sie ein falsches Abbild der Artvorkommen suggerieren könnten. So resultierte aus einem kürzlich erfolgten Monitoring im Kanton Aargau, dass der Baummarder dort weit verbreitet ist. Vergleichbare Landschaften angrenzender Kantone zeigen hingegen auf der Verbreitungskarte eine auffallend lückige Verbreitung. \n  \n    Das fehlende Wissen über das Vorkommen von Kleinraubtieren wird damit augenfällig. Welche Gründe gibt es dafür?\ndate: 2014-02-01\n---\n\n### Erstens: Das Verhalten.\n\nDie verschiedenen Kleinraubtierarten begegnen dem Menschen wenig,\nbedingt u.a. durch folgende Verhaltensweisen:\n\n- Zum Teil dämmerungs- und nachtaktiv\n- Aufenthalt und Fortbewegung oft in Deckung oder in Erdlöchern.\n- flinke Fortbewegungsweise\n- per se klein, somit auch der Ort für Unterschlupf und ihre Spuren.\n- Tote Tiere (auch Verkehrsopfer) werden übersehen und rasch von\n    Aasfressern abgeräumt.\n\nWenn wir auf ihre Sichtung zählen dürfen, erhöht sich die Zahl der registrierten Begegnungen und wir erfahren zumindest am Zimmerberg mehr über die Verbreitung und ansatzweise etwas über die Bestände der Kleinraubtiere.\n\n### Zweitens: Die öffentliche Hand kann zu wenig ihrer Verantwortung gegenüber gefährdeten Arten gerecht werden.\n\nJagd und Schutz der Kleinraubtiere unterstehen laut Gesetz der Jagd- und\nFischereiverwaltung des Kantons Zürich. Sie interessiert sich im\nWesentlichen für die attraktiven jagdbaren Arten, wozu die\nKleinraubtiere nicht zählen.\n\nEine Aufgabe der Fachstelle für Naturschutz des Kantons Zürich besteht\ndarin, dem Aussterben von Pflanzen- und Tierarten entgegenzuwirken.\nAngesichts der vielen bedrohten Arten und beschränkten Mittel werden\naber momentan vor allem prioritäre Arten mit Aktionsplänen artspezifisch\ngefördert. Hier kommen Mauswiesel und Iltis zu kurz; Ein Aktionsplan\nscheint ausser Reichweite obwohl sie auf der [Roten\nListe](http://www.artenschutz.ch/RLDetails/RL1_S%C3%A4uger.pdf)\nerscheinen.\n\nDie Datenlücken der Kleinraubtier-Bestände dürften mit ein Grund sein\ndafür, dass ein gezielter Schutzbedarf gemäss der Liste der national\nprioritären Arten des Bundesamts für Umwelt für Mauswiesel und Iltis als\n\"unsicher\" taxiert wird. \n\nMit ihrer Sichtungs-Meldung tragen Sie dazu bei, den Handlungsbedarf\nin Bezug auf die Kleinraubtiere zu klären. \n\n\n\n<!--http://wieselundco.ch/mithelfen-anpacken/beobachtung/28-warum-und-wozu-hilft-meine-sichtungs-meldung-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,65 @@
+---
+title: 'Hecken- und Waldrandaufwertungen'
+description: |
+  Hecken und Ufergehölze sind vielerorts die wichtigsten Deckungsstrukturen für Kleinraubtiere und unzählige andere Wildtiere. Zugleich bieten sie auch einen unverzichtbaren Teillebensraum z.B. als Nahrungsquelle und Wanderkorridore. Ufergehölze sind oftmals die einzigen weiltläufigen und wirkungsvollen Vernetzungselemente in der Zimmerberglandschaft.
+  
+    Gestufte und gebuchtete Waldränder bilden enorm wichtige Übergangslebensräume zwischen Wald und Offenland. 
+    
+    Natürlich engagiert sich Wiesel & Co am Zimmerberg beratend und tatkräftig für den Erhalt, die Aufwertung und die Neuanlage solcher Gehölze. Greifen auch Sie gerne auf unser Knowhow zurück! 
+date: 2017-04-04
+image: 03_rietwies_red.jpg
+---
+
+
+```{r , echo = FALSE}
+knitr::include_graphics('1Heckenlandschaft_bei_Almens.JPG', error = FALSE) #images/Workshops_Kurstage/Heckenpflege/1Heckenlandschaft_bei_Almens.JPG
+```
+
+Bis Mitte 2020 können wir diese Dienstleistung kostenlos anbieten. Das Angebot gilt nicht nur für Hecken in der Landwirtschaft, sondern auch für private oder öffentliche Anlagen mit Anschluss an Wildtierlebensräume. Folgend wird ein Beispiel einer Heckenpflege fotografisch vorgestellt. Ausserdem steht ein wertvolles Dossier rund um die Thematik von Hecken und Waldrändern zum Download bereit.
+
+Bereits einige Male konnten mit Unterstützung von Wiesel & Co am
+Zimmerberg Hecken, Feld- und Ufergehölze auf landwirtschaftlichen
+Nutzflächen durch gezielte Pflegemassnahmen in die <a href="https://www.strickhof.ch/publikationen/hecken-feld-und-ufergehoelze/" target="_blank">Qualitätsstufe II der DZV</a> überführt
+werden. Damit wird die vielfältige Zusammensetzung des Gehölzes und ihre
+ökologische Pflege durch 8-jährige Verträge auf Bundesebene entschädigt
+und gesichert. 
+
+ 
+
+Die folgenden Bilder zeigen beispielhaft, wie eine Niederhecke unter
+Einbezug ökologischer Gesichtspunkten gepflegt werden kann. Selektiver
+Stockschnitt schnellwachsender Arten fördert die Artenvielfalt,
+gezielter Kopfschnitt erzeugt Nistgehölze, Totholz wird toleriert, mit
+dem Schnittgut werden spezifische Kleinstrukturen angelegt etc. Werden
+letztere grosszügig z.B. auf Haselstöcken erstellt, so können langsam
+wachsende Gehölze und die Stufigkeit der Hecke zusätzlich gefördert
+werden.
+
+ 
+
+<!-- {gallery}Workshops\_Kurstage/Heckenpflege/Album-Heckenpflege{/gallery} -->
+
+In Zusammenarbeit mit dem Obstgartenprojekt Horgen–Wädenswil sowie dem
+Vernetzungsprojekt Horgen–Wädenswil und dem Forstrevier linkes
+Seeufer/Höhronen, wurde [Ende Januar 2017 ein Hecken- und
+Waldrandpflegekurs](/infoveranstaltungen/2017-01-30-79-hecken-und-waldrandpflegeku/)
+organisiert. Ein gelungener Mix aus Gruppenarbeiten,
+Informationsvermittlung und praktischer Gehölzpflege sorgte bei über 30
+TeilnehmerInnen für gute Stimmung.  
+
+Eigens für diesen Workshop wurde ein umfassendes Dossier erstellt, das
+im Tagesverlauf zur Anwendung kam und fortan als Nachschlagewerk dienen
+kann. 
+
+[Das im April 2018 aktualisierte Dossier steht hier zur freien
+Verfügung.](Dossier-HeckenWaldrandPflegekurs_20180404.compressed.pdf)
+Es zeigt von der Pflanzenwahl über gesetzliche Grundlagen, das
+Beitragswesen, Nutzen, Checklisten bis hin zur ökologischen Aufwertung
+so ziemlich alles relevante bzgl. Hecken und Waldrändern in der
+Landschaft.
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/193617721@N08/albums/72157719598681353" title="Heckenpflege Rietwies, Horgen 2016"><img src="https://live.staticflickr.com/65535/51374077633_abc769301a_z.jpg" width="640" height="480" alt="Heckenpflege Rietwies, Horgen 2016"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+
+
+<!--http://wieselundco.ch/projekt/massnahmen/107-hecken-und-waldrandaufwertungen-->

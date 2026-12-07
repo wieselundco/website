@@ -1,0 +1,15 @@
+{
+  "hash": "51cc07f4ae450e58d7209e1719a6cd3f",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Projektverlängerung bis Mitte 2021'\ndescription: |\n  Gemäss Projektbeschrieb der Projektphase 2 war das bisherige offizielle Projektende der 31. Mai 2020. Es ist eine Tatsache, dass die Trägerschaft gut mit seinem Budget gehaushaltet und dennoch bereits viele seiner Ziele erreicht hat. Dies erlaubt dem Projekt bei gleichbleibendem Finanzierungsplan und unveränderten Projektzielen 1 Jahr länger die Lebensräume von Wiesel & Co zu vernetzen. \n  \n  \ndate: 2019-12-26\nimage: 600px-CH-Hinweissignal-Einbahnstrassesvg.png\n---\n\n[Unsere Partner](/ueber-uns/7-partner/) haben nichts dagegen einzuwenden. Wir bedanken uns für Ihr Vertrauen. \n\n  Die Trägerschaft kann sich somit auf ein zusätzliches produktives Projektjahr freuen. Der Fokus liegt u.a.  auf der Sanierung von Feldscheunen, der Erarbeitung von Grossstrukturen und der Durchführung von Wieselwerken mit Schulklassen.\n\nDahingehend profitieren alle Interessengruppen von dem, was das Projekt schon an Grundlagen geschaffen hat und in der Endphase noch vollenden bzw. abrunden kann.\n\n\n\n\n<!--http://wieselundco.ch/2-uncategorised/127-projektverlaengerung-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

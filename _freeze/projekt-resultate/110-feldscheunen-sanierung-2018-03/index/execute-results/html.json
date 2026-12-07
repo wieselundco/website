@@ -1,0 +1,15 @@
+{
+  "hash": "784e0ae3076d1e90c8c9670520c8eb24",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Die Streuhütte in der Steinweid lebt auf '\ndescription: |\n  Auch die Streuhütte in der Steinweid erfuhr die zweite Sanierungsetappe. Wie im Fall des Objekts im Hinterbergried ist auch hier die Besitzerfamilie fachkundig und leistet eigens unzählige Stunden zur Restauration des Holzbaus.  \n  \n    Die Fotogalerie zeigt, wie aufwändig das legale Vorgehen der Instandstellung ist. \ndate: 2018-03-22\nimage: 1430314439048_red.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](09_FS-Steinweid_Maerz18.jpg){width=1000}\n:::\n:::\n\n\nDurch das rechtzeitige Abstützen und \"Vertauen\" überstand die stark\nbaufällige Hütte die Winterstürme der letzten drei Jahre.\n\nMit grosser Sorgfalt wurden in der ersten Etappe die Schwellenbalken\nersetzt und auf den bestehenden Fundamentsteinen ausgerichtet. Um den\ngeschützten, moorigen Untergrund nicht zu beeinträchtigen, wurden die\nFundamentsteine  nur wo notwendig ab Oberkante aufgemörtelt.\n\nVergangenes Winterhalbjahr bekam die Streuhütte nach alter\nHandwerkskunst neue Fetten und Sparren eingepasst. Möglicherweise werden\ndie ursprünglichen Beschläge und Scharniere wieder für die künftigen\nTore verwendet. \n\n<!-- {gallery}fotos/Feldscheunen/Sanierungen/Steinweid/Maerz2018/Album{/gallery} -->\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719598339363\" title=\"Album\"><img src=\"https://live.staticflickr.com/65535/51340519213_f5fc5fc05d_z.jpg\" width=\"640\" height=\"480\" alt=\"Album\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n  Während die Hälfte der Fassadenseiten bereits neue, sägerohe\nVerschalungsbretter verpasst bekam, ist die andere Hälfte noch\nausstehend für die kommende, voraussichtlich abschliessende\nSanierungsetappe. Auch für das Eindecken des Daches sind noch einige\nArbeiten am Unterdach ausstehend. \n\nFür die abschliessenden Arbeiten wünschen wir den engagierten\nHüttenbesitzern in der Steinweid und dem Hinterbergried beste äussere\nBedingungen und viel Erfolg!\n\n[Hintergründe zur Sanierung von\nFeldscheunen.](/projekt-massnahmen/62-wir-unterstuetzen-die-instanstellung-/) \n\n \n\n\n\n<!--http://wieselundco.ch/projekt/resultate/110-feldscheunen-sanierung-2018-03-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

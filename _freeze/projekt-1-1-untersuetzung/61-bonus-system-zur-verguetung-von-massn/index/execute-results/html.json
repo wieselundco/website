@@ -1,0 +1,15 @@
+{
+  "hash": "79802ef154c2b6c55b9da5ef47bc0b2a",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Bonussystem zur Massnahmen-Realisierung'\ndescription: |\n  Das Bonus-System von Wiesel & Co am Zimmerberg zur Realisierung von Kleinraubtier-freundlichen Massnahmen definiert eingangs die Rahmenbedingungen für eine finanzielle Unterstützung im Rahmen des Projektfonds. Zahlungen sind beispielsweise an Landwirte möglich, wobei sie die Direktzahlungen zur Biodiversitäts-Förderung unabhängig von dessen Anforderungen ergänzen können.\ndate: 2016-01-20\nimage: bonussystem.png\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](bonussystem.png){width=421}\n:::\n:::\n\n\n\n\nDie 4 Typen von Strukturen mit Möglichkeit zur finanziellen Abgeltung\nwerden auf Seite 2 und 3 in je einer durchgehenden Spalte beschrieben\n(Feldscheunen-Sanierungen werden im Einzelfall behandelt,\n[vgl. diesem Beitrag](/projekt-massnahmen/62-wir-unterstuetzen-die-instanstellung-/));\nIn den Spalten folgen den baulichen Anforderungen auf Seite 2 die\nVergütungen für die Erstellung und der Bonus für den Erhalt (&\nUnterhalt) nach jeweils zwei Jahren auf Seite 3.\n\nBei den Vergütungen für die Erstellung wird zudem unterschieden, ob die\nStrukturen eigens vom Bewirtschafter oder in Zusammenarbeit mit\nFreiwilligen von Wiesel & Co am Zimmerberg erstellt werden. Zeigt sich\ndie Trägerschaft (WiCoZ) für die Erstellung zuständig, so entfällt die\nErstvergütung, nach 2 Jahren kann der Bonus dennoch geltend gemacht\nwerden.\n\nWird die Struktur weiter als 10m von der nächsten zweckmässigen\nDeckungsstruktur für Kleinraubtiere erstellt, so kann ein\ngrösserer (dunkelgelb hinterlegter) Betrag gesprochen werden, als wenn\ninnerhalb 10m bereits andere Deckungsstrukturen Schutz bieten (hellgelb\nhinterlegter Betrag) \n \n\nDer Projektfond wird übrigens hauptsächlich ermöglicht durch Gelder, die\nfür gemeinnützige Zwecke vorgesehen sind und belastet insofern nicht das\nBudget der öffentlichen Hand.\n\n\n\n<!--http://wieselundco.ch/projekt/1-1-untersuetzung/61-bonus-system-zur-verguetung-von-massnahmen-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

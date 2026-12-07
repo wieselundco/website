@@ -1,4 +1,0 @@
----
-title: "Bonus System"
-listing: projekt-1-1-untersuetzung
----

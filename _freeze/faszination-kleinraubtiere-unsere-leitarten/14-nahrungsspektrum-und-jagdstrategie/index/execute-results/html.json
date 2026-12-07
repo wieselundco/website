@@ -1,0 +1,15 @@
+{
+  "hash": "b5aedae25dfe0c284f0c51f7f1224a9f",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Jagdstrategie'\ndescription: |\n  Bei Hermelin und Mauswiesel liegt der Beuteanteil von Wühlmäusen bei rund 90%. Es ist ihre langgestreckte, kurzbeinige Statur, die ihnen das Monopol auf die Jagd in den Behausungen (Erdgängen) der Wühlmäuse sichert. Bei ihrer eifrigen Aktivität verbrennen Sie sehr viel Energie und sind darauf angewiesen täglich rund ein Drittel ihrer Körpermasse an Nahrung aufzunehmen. Ein Hermelin vertilgt entsprechend 1-2 Wühlmäuse pro Tag.\ndate: 2014-01-01\nimage: hermelin_mit_beute_crop.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](hermelin_mit_beute_crop.jpg){width=168}\n:::\n:::\n\n\nFettreserven können sich die Wiesel kaum anfressen, dies als Anpassung\nan ihr Jagdrevier mit den engen Mäuselöchern. Richtig prekär muss sich\nihre Situation im Winter anfühlen. Die fehlenden Fettreserven lassen\nweder eine längere Pause geschweige denn eine Winterruhe zu. Im\nGegenteil, der Bedarf nach Nahrung erhöht sich im Winter weiter; Der\nWärmeverlust ist bei Kälte durch die  im Verhältnis zur Körpermasse\ngrosse Körperoberfläche besonders stark spürbar. Die Fortbewegung unter\nder isolierenden Schneedecke erhöht ihre Überlebensdauer wesentlich;\nOberhalb der Schneedecke würde den Wieseln bei eisiger Winterkälte schon\nnach wenigen Stunden ohne Nahrung der Hungertod drohen. So suchen ausser\ndem äussert dicht befellten Baummarder alle Kleinraubtiere winters gerne\nin Behausungen nach Wärme und profitieren dort vom reicheren\nNahrungsangebot.\n\nDer Dachs und die beiden Marderarten ernähren sich je nach Angebot nebst\nfleischlicher Nahrung u.a. auch von Beeren, Früchten und Insekten. Sie\nsind opportunistische Allesfresser und verschmähen auch Spitzmäuse\nnicht. Der Iltis ist mit seinem feinen Geruchssinn stets auf der Suche\nnach Fröschen und Kröten. Entlang Feuchtgebieten fühlt er sich daher\nwohl, jedoch auch in feuchten Nischen von Wäldern, einem beliebten\nLandlebensraum von Amphibien.\n\nDa gerade Erdkröten starke Gifte in den Ohrdrüsen lagern, fressen\nIltisse oft nur deren Rumpf und Beine, lassen den Kopf also liegen. Ein\nanderer wesentlicher Anteil der Nahrung des Iltis sind Mäuse, aber auch\ner verschmäht weder Pflanzliches noch Wirbellose.\n\n\n\n<!--http://wieselundco.ch/faszination-kleinraubtiere/unsere-leitarten/14-nahrungsspektrum-und-jagdstrategie-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

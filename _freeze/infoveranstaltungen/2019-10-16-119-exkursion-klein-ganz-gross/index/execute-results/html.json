@@ -1,0 +1,15 @@
+{
+  "hash": "f3a0725371aa8dfce620b17071473e91",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Exkursion: \"Klein ganz gross - den Wieseln auf der Spur\"'\ndescription: |\n  Sie sind mitten unter uns. Trotzdem sehen wir sie kaum. Kleinraubtiere sind nicht nur ausgezeichnete Jäger, sie können sich auch gut verstecken. \n  \n    Wir machen uns in Wädenswil auf die Suche nach ihren Verstecken und finden heraus, wo und wie sie leben. \ndate: 2019-10-16\nimage: Hermelin_Sh_Sonnenberg_Foto_Alois_Oberlin_viaStefan_Inneichen_snip_red.jpg\n---\n\nAnschliessend erwartet uns ein feiner Bio-Apéro auf dem Schluchtalhof.   \n    \n   Montag 28. Oktober 2019 – Start 15 Uhr Apéro ab 17 UhrAnmeldung bis 20.10.2019! Details unter www.dihei-unterwägs.ch  \n\n\n\n\n\n\n<!--http://wieselundco.ch/14-news/119-exkursion-klein-ganz-gross-den-wieseln-auf-der-spur-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

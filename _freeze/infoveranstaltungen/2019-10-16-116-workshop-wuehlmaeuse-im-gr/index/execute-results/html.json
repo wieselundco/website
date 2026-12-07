@@ -1,0 +1,15 @@
+{
+  "hash": "8d0c633ec331151977c02f10bf0238dc",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Einladung zum Workshop am Fr 25. Okt. 2019 : «Wühlmäuse im Griff?»'\ndescription: |\n   In manchen landwirtschaftlichen Kulturen kann man keine Wühlmäuse dulden und auch im Wiesland bereiten sie Probleme. Der Herbst ist ein guter Zeitpunkt, um einzugreifen.   \n   \n      Welches sind die effizientesten und nachhaltigsten Bekämpfungsmethoden? Wie vergrämt man Wühlmäuse? Wie fördert man die natürlichen Wühlmaus-Feinde und ihren Zugriff auf die Nager?   \n      \n     \ndate: 2019-10-16\nimage: maulwurf_haufen_titel.jpg\n---\n\n[Hier geht's zur Rubrik \"Wühlmäuse im Griff?\"](/Wuehlmaeuse.html)\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](2017-10-27_112236_red.jpg){width=282}\n:::\n:::\n\n Der professionelle Mauser Matthias Wüst vermittelt seine Erfahrungen in Praxis & Theorie und bietet Raum für Diskussionen. Zudem thematisiert er aktuelle Entwicklungen zum Thema Wühlmäuse in der Landwirtschaft.\n \n   Das Angebot richtet sich im Speziellen an Personen aus der Landwirtschaft, dem Gartenbau, dem Naturschutz und andere Grünflächenbewirtschafter. Teilnehmende können bei der Anmeldung Anregungen und Fragen zu spezifischen Themen einbringen.   Austragungsort ist der diversifizierte Schluchtalhof am Wädenswiler Berg.  «Mehr erfahren» für Programm und Anmeldung. Wir freuen uns über Ihre Teilnahme!\n\n\nAustragungsort ist der diversifizierte Schluchtalhof am Wädenswiler\nBerg.\n\nKosten: Fr. 50.-  inkl. Handout und Bio-Zmittag (Halbtag mit/ohne\nZmittag: Fr. 40.-/30.-)  \n\nTeilnehmerzahl beschränkt – Berücksichtigung nach Eingang der Anmeldung.\n\n \n**Anmeldung via diesen Link \n<a href='https://www.google.com/url?q=https://goo.gl/forms/6kydQp1sDhqOFjP33&sa=D&usd=2&usg=AOvVaw1JNT8VTkfOsrouo0vtxd29' target='_blank'>ANMELDUNG</a> oder\n<keller@wieselundco.ch> **\n\n**bis spätestens Dienstag 22. Oktober 2019**\n\nWir freuen uns über Ihre Teilnahme! \n\n\nMan kann ganztags oder nur am Vor- oder Nachmittag den Workshop besuchen\n– Beachten Sie das Programm: \n\n \n\n**Programm** (kleine Änderungen vorbehalten)  \n\n- 9.45 Uhr Türöffnung, Barbezahlung Kursgeld, Kafi & Zopf\n- 10.15 Uhr Theorie: Wühlmaus-Arten, Schadbilder, gängige Wühlmausfallen\n- bis 12 Uhr Praxis: verschiedene Fallentypen stellen in Kulturen.\n- *Zmittag und Austausch*\n- 13.30 Uhr Theorie: Fortsetzung Bekämpfungsmethoden, Möglichkeiten und\nGrenzen von natürlichen Feinden.\n- 14.00 Uhr Praxis: Gestellte Fallen kontrollieren. Möglichkeiten für\nEinsatz von natürlichen Feinde ansehen.\n- 15.00 Uhr Theorie: Forschung und Entwicklungen bzgl. Wühlmäuse und-bekämpfung\n- 15.30 Uhr Fördermassnahmen Wiesel & Co am Zimmerberg\n- 15.45 Uhr Diskussionen & Zusammenfassung\n- ab 16 Uhr weiterer Austausch, wer Zeit & Lust hat\n\n \n\n\n\n<!--http://wieselundco.ch/14-news/116-workshop-wuehlmaeuse-im-griff-2-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

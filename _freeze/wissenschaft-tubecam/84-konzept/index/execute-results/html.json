@@ -1,0 +1,15 @@
+{
+  "hash": "b9987a0fdf4e998e8f636583280ff01b",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Videoclip zum Konzept'\ndescription: |\n   Sehen Sie hier den professionellen Videoclip zum Projekt TubeCam! \ndate: 2017-03-05\n---\n\n<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/r5h00LSAyMc\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n\n\n\n\n<!--http://wieselundco.ch/wissenschaft/tubecam/84-konzept-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

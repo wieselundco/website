@@ -1,0 +1,8 @@
+---
+title: "Welche Massnahmen?"
+listing:
+  contents: projekt-massnahmen
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

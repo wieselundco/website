@@ -1,0 +1,15 @@
+{
+  "hash": "5000e7964641af27b3fbbe7652ae161d",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Kinderaugen, Äste, Wienerli und Tinte'\ndescription: |\n  Was braucht es mehr für einen kompletten Aktionstag mit Wiesel & Co am Zimmerberg? Vielleicht Sonnenstrahlen? Auch diese segneten unser geschäftiges Treiben an den beiden ersten Einsätzen im 2017. \n  \n    Etwas zeigte sich uns wieder einmal auf erfreuliche Weise:\ndate: 2017-02-15\nimage: 30_Ausee.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](18_Ausee.jpg){width=600}\n:::\n:::\n\n\n**Was braucht es mehr für einen kompletten Aktionstag mit Wiesel & Co am\nZimmerberg? Vielleicht Sonnenstrahlen? Auch diese segneten unser\ngeschäftiges Treiben an den beiden ersten Einsätzen im 2017.**\n\n**Etwas zeigte sich uns wieder einmal auf erfreuliche Weise:**\n\nUnsere jüngsten Teilnehmenden lieben es mit anzupacken.\n\nSchon mit gut 3 Jahren kann das Ausstatten von Nistkammern zur\nLeidenschaft werden, derweil die älteren Geschwister sich in der Technik\nmit der Handsäge üben und Astmaterial richten.\n\nDer Kontakt zur Erwachsenenwelt ist sehr greifbar. Ein Traktor mit\nAnhänger löst Bubenträume aus – schnell ist die Kabine voll besetzt.\nEbenfalls wird gerne der Forsthelm aufgesetzt und ausprobiert wie schwer\neine Motorsäge ist. Den Treibstoffkanister dürfen ruhig noch die\nErwachsenen tragen.\n\nMittagspause. Es wird gemunkelt, dass ganz egal ist, welche Suppe man\nden Kids vorsetzt, solange darin Wienerli schwimmen…\n\nAuf die frisch Gestärkten warten neue Aufgaben: Wie fertige ich aus\nwenigen Strohballen einen geschützten - das heisst sicheren und gut\nisolierten Raum - zum Ausruhen und zur Jungenaufzucht? Wie gestalten wir\nden Aussenraum, damit die Tiere möglichst stressfrei zwischen\nUnterschlupf und Jagdgrund wechseln können?\n\nUnd woher wissen wir nun, ob unsere Arbeit von den Kleinraubtieren\nangenommen wird? Rasch ist klar, wie ein Spurentunnel funktioniert. Das\nEinrichten fordert reichlich Fingerspitzengefühl und stellt sogar einige\ngrundlegende wissenschaftliche Fragen.\n\nDa kommt das Stempelspiel zum Abschluss wie gerufen. Schliesslich darf\nman ja noch Kind sein. \n\n<!-- {gallery}fotos/Aktionstage\\_Winter\\_2015\\_6/Moos\\_Ausee\\_Feb2017{/gallery} -->\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719653736630\" title=\"Moos_Ausee_Feb2017\"><img src=\"https://live.staticflickr.com/65535/51339712812_056199c4ca_z.jpg\" width=\"640\" height=\"480\" alt=\"Moos_Ausee_Feb2017\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n\n\n<!--http://wieselundco.ch/2-uncategorised/81-aktionstage-februar-2017-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

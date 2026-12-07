@@ -1,0 +1,15 @@
+{
+  "hash": "e84b668ba9f61b8acffde0ccd5f61c4b",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Projektziel'\ndescription: |\n  Der Lebensraumverlust durch den Siedlungsausbau und die Intensivierung der Landwirtschaft sind für viele Tierarten eine grosse Bedrohung geworden. Auch die Bestände von Mauswiesel, Hermelin, Iltis und Baummarder im Schweizer Mittelland sind nach einheitlicher Beurteilung von Fachleuten im Rückgang begriffen.\ndate: 2017-03-05\n---\n\n\nNeben Schutz- und Förderungsmassnahmen ist es dringend nötig,\nInformationen zu den Tierbeständen zu erfassen. Nur so können negative\nTendenzen frühzeitig erkannt oder die Wirkung von Fördermassnamen\ngeprüft werden. Aktuell ist die Erfassung von Kleinsäugern äusserst\naufwendig und nur punktuell durchführbar.\n\nDas Projektziel verfolgt die Entwicklung einer Methode, die gegenüber\nder heute gängigen Praxis (Spurentunnel) folgende Vorteile aufweist:\n\n- Geringerer Zeitaufwand und geringere Gesamtkosten\n- Höhere Datenqualität und grössere Wissensausbeute\n- Tierschutzgerecht\n- Ermöglicht zuverlässige Datenerhebung und -auswertung durch Laien\n\n\n\n<!--http://wieselundco.ch/wissenschaft/tubecam/83-projektziel-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "127a20d1797c14f33fac86e2a0875705",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Braun-weisses Hermelin'\ndescription: |\n  Dass die Wiesel wieder im Gebiet der Tennisplätze in Kilchberg anzutreffen sind, zeigen die zwei nachfolgenden Erlebnisse der Schreibenden:\ndate: 2014-01-30\nimage: PICT_20120722_32711.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](D90_20140127_39322_387_257_90.jpg){width=194}\n:::\n\n::: {.cell-output-display}\n![](D90_20140127_39328_387_257_90.jpg){width=194}\n:::\n:::\n\n\n\nIm letztjährigen Frühling (also im Jahr 2013) war es, als ich mit meinem\nHund ganz in der Nähe besagter Tennisplätze unterwegs war. Die Wiesen\nausgangs Dorf leuchteten grün mit restlichen Schneeflecken darin. Einer\ndieser Schneeflecke bewegte sich plötzlich. Da es zeitweilig böig\nwindete nahm ich zuerst an, es handle sich um einen achtlos\nweggeworfenen Plastiksack, der vom Wind hin und her geweht wird. Die\nSprünge, die dieser vermeintliche Sack machte, kamen mir dann aber doch\netwas seltsam vor. Mittels Feldstecher, den ich als Ornithologin immer\ndabei habe, entpuppte sich der weisse Derwisch als Hermelin. Also ein\nWiesel im Winterkleid. Diese Entdeckung war so toll, dass ich regelrecht\nHerzklopfen bekam. Da das Tierchen sich von mir und meinem ruhigen Hund\nüberhaupt nicht stören liess, konnte ich es sogar mit meinem Handy\nfilmen.\n\nVor wenigen Wochen (Ende Januar 2014) sorgte eine weitere Hermelin\nSichtung für ausserordentliches Herzklopfen bei mir. Im gleichen Gebiet\n- noch näher bei den Tennisplätzen - nahm ich wieder einen weissen Fleck\nwahr. Auch dieser hüpfte hin und her. Und wieder war das Wetter\nstürmisch. Doch diesmal hatte ich keinen Feldstecher dabei, weil ich\netwas unverhofft hier unterwegs war. Ich hatte nämlich gerade die\nTennisplätze für die erste Wiesel Reportage fotografiert und wollte mich\nauf den Heimweg machen. Nur, den Fotoapparat hatte ich im Rucksack. Auch\ndieses Hermelin liess sich von mir nicht stören, obwohl ich zuerst mein\nVelo parkieren und den Rucksack öffnen musste, und ich an erhöhter\nStelle gut sichtbar war. Es gelangen mir einige nicht ganz scharfe\nFotos. Doch gut zu erkennen ist, dass das Hermelin wegen des bisher\nmilden Winters nicht gänzlich weiss gefärbt ist.\n\nDas schönste an diesen Beobachtungen ist zu wissen, dass sich die\nsympathischen kleinen Räuber im Gebiet Chirchmoos nach längerer\nAbwesenheit wieder heimisch fühlen. Die in den letzten Jahren\numgesetzten Lebensraum Aufwertungen wie ganzjährige Säume,\nAltgrasstreifen und Steinhaufen haben sicher einiges dazu beigetragen.\n\nSusanne Heusser\n\n\n\n<!--http://wieselundco.ch/faszination-kleinraubtiere/mensch-wiesel/25-braun-weisses-hermelin-in-kilchberg-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

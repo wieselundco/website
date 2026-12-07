@@ -1,0 +1,15 @@
+{
+  "hash": "26d0031e43cf3713d30c0bfbbb6c8073",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Bau von Nistkammern - und der Frühling kann beginnen'\ndescription: |\n  Der Mai ist üblicherweise der Monat, wann Hermelin, Mauswiesel und Iltis Jungen zur Welt bringen. Entsprechend wollen wir den April noch zum Bau von Nistkammern und Deckungen nutzen.  \n\n  Wie gewohnt bieten wir Ihnen Gelegenheit, an der frischen Luft etwas sinnvolles für die Naturwerte zu unternehmen. Die ganze Familie ist eingeladen zu erfreulichen Bekanntschaften, Lernerlebnissen und Taten. Natürlich offerieren wir währschafte Zwischenverpflegung ab Hof.      \n  \n\ndate: 2017-04-03\nimage: Hermelin-30.06.20110004_oessm.org_snipe.jpg\n---\nAm Samstag 8. April werden wir eine stattliche Baumhecke in Samstagern mit Asthaufen ausstatten. Ein weiteres Ziel ist die Förderung der Vielfalt von Strauch- und Baumarten.  \n\nAm Samstag 29. April ist am östlichen Waldrand des Reidholzes eine umfassende Waldrandaufwertung angesagt. Buchten in der Waldrandlinie ermöglichen den Wechsel von Krautflächen, heckenartigem Dickicht sowie bäumigen Überhältern. Mit dem anfallenden Astmaterial bauen wir Wiesel-Burgen.  \n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](26_Aktiontage_Winter15_6.JPG){width=900}\n:::\n:::\n\n\n\n\n\n\n<!--http://wieselundco.ch/14-news/95-aktionstage-april-2017-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

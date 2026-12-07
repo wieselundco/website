@@ -1,0 +1,15 @@
+{
+  "hash": "6df7eb2b769c8be87d311600f6b73f6f",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Streuhütte im Hinterbergried steht wieder auf dem Trockenen'\ndescription: |\n  Sanierungsetappe 2 der Streuhütte im Hinterbergried: \n  \n    Feuchtigkeit oder Wechselfeuchtigkeit bedeutet bekanntlich für die meisten Hölzer den schnellen Zerfall. \n  \n    Streuhütten haben dementsprechend sprichwörtlich einen schlechten Stand. \n  \n    Die Besitzer des Objekts im Hinterbergried (Schönenberg) nutzten das prächtige Herbstwetter für die Fortführung der Instandstellung. \ndate: 2017-10-22\nimage: Hinterberg_Sanierung_5.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](20.00.47.jpeg){width=800}\n:::\n:::\n\n\nDurch das Anheben der Dachkonstruktion konnte die Erneuerung der\ntragenden Elemente vollendet werden:\n\nIn erster Linie müssen dazu die teilweise über die\nJahrzehnte regelrecht abgetauchten Fundamentsteine gerichtet und\naufgemauert werden.\n\nBereits wurde der Schwellenkranz vervollständigt und die verbliebenen\nalten Eckständer, Streben etc. ersetzt.\n\nDie montierten Bretter der Fassade leuchten auffällig aus der\nRietlandschaft. Bereits sind sie dem herbstlichen Wetter ausgesetzt.\nNoch ist die Sanierung nicht abgeschlossen - wir dürfen gespannt sein\nauf den Finish. \n\n[Bericht zum Start der Instandstellung im Frühling\n2017.](/projekt-resultate/94-feldscheunen-sanierung-2016-7/)\n\n[Hintergründe zur Sanierung von\nFeldscheunen.](/projekt-massnahmen/62-wir-unterstuetzen-die-instanstellung-/) \n\n<!-- {gallery}fotos/Feldscheunen/Sanierungen/Hinterberg2016\\_7/2017-10-22{/gallery} -->\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719603584876\" title=\"2017-10-22\"><img src=\"https://live.staticflickr.com/65535/51340950329_d42c24af92_z.jpg\" width=\"640\" height=\"480\" alt=\"2017-10-22\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n\n\n<!--http://wieselundco.ch/projekt/resultate/101-feldscheunen-sanierung-2017-10-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

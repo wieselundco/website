@@ -1,0 +1,15 @@
+{
+  "hash": "80ef469b2680070ade6a4b809309c236",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Lebensraumanalyse für den Bezirk Horgen'\ndescription: |\n  Im Rahmen seines Masterstudiums erstellte Nils Ratnaweera, Ex-Präsident des Vereins Naturschutz Richterswil - Samstagern und Gründungsmitglied der Trägerschaft von \"Wiesel & Co am Zimmerberg\", eine Lebensraum-Analyse im Projektperimeter. Sie zeigt für die jeweilige Zielart die aufgrund verfügbarer Geodaten berechnete Eignung des Ortes als Jagdgrund. Das Resultat kann hier online begutachtet werden.\ndate: 2015-03-02\nimage: lra.png\n---\n\n<!-- TODO: find the habitat suitability raster data (LRA) and recreate this map — original ZHAW ArcGIS map is no longer available -->\n\n**Die interaktive Karte ist leider nicht mehr verfügbar.**\n\nFür Rückfragen zur Entstehungsweise und für Ihre Rückmeldungen\nzur Karte kontaktieren Sie bitte Nils Ratnaweera\nratnaweera@wieselundco.ch.  \n  \n**Noch ein Hinweis für die Handhabung der online Karte:**  \nIn der Grundeinstellung werden die Lebensraum-Potentiale aller drei\nZielarten (Hermelin, Mauswiesel und Iltis) angezeigt. \n\n  Für eine bessere\nÜbersicht clicken Sie unterhalb dem Titel \"Lebensraumanalyse\" auf Layer,\nund wählen in der Folge die gewünschte Zielart aus. In der Menu-Leiste\nfinden Sie zudem einige weitere praktische Einstellungsmöglichkeiten wie\ndie Legende.\n\n \n\n**Urheberrechtshinweis**\n\nDas Resultat der studentischen Arbeit ist im Eigentum der <a href=\"https://www.zhaw.ch/de/lsfm/institute-zentren/iunr/\" target=\"_blank\">Zürcher\nHochschule für Angewandte Wissenschaften.</a> \n\n\n\n\n<!--http://wieselundco.ch/wissenschaft/wiesel-co-projekte/51-lra-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

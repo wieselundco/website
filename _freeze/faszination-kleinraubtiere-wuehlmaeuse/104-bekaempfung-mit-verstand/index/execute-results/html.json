@@ -1,0 +1,15 @@
+{
+  "hash": "4b6ed82c2221101c29894004a2275619",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Bekämpfung mit Verstand'\ndescription: |\n  Eine Massenvermehrung von Wühlmäusen wünscht sich kein Produzent in seinen Kulturen. Mit einer steten Bekämpfung bzw. Bejagung ist ein solches Ereignis sehr unwahrscheinlich.  \n    \n    Natürliche Feinde wie Greif- und Schreitvögel, Fuchs und Hauskatze und insbesondere die beiden Wieselarten sorgen zuverlässig für diese Regulierung, falls Ihnen ein geeigneter Lebensraum zugestanden wird. Greifvögeln kann beispielsweise mit Sitzstangen gut die Jagd erleichtert werden.  \n    \n\ndate: 2018-02-13\nimage: hermelin-mit-fetter-beute-974efa75-6f44-49f1-bf21-c088b1e32468.jpg\n---\n\nIm Fall von Wieseln werden dahingehende Lebensraumaufwertungen durch unser Projekt gefördert. Wiesel sind insofern gegenüber anderen Jägern im Vorteil, als dass sie in die Gänge der Wühlmäuse vordringen und damit sogar deren Brut rauben können. Pro Woche vertilgt ein Hermelin ca. 10 Wühlmäuse. Während der Jungenaufzucht werden für die durchschnittlich 8 Jungen weitere ca.  15 Mäuse pro Woche benötigt!   \n    \nDiese \"Ökosystemleistung\" erfordert von den Bewirtschaftern einzig eine vernünftige, ökologische Anordnung und Ausstattung ihrer Bewirtschaftungsflächen. Gleichzeitig muss unbedingt auf die Bekämpfung der Wühlmäuse mittels Giftködern verzichtet werden. \nDie Vergasung (z.B. mittels \"Mauki\") sollte ebenfalls sehr zurückhaltend angewendet werden, da sich Wiesel oft in den Gängen aufhalten, ja teilweise sogar dort vermehren. \nIn die mechanischen Fallen geraten die Wiesel jedoch recht selten - Zugleich ist dies die verlässlichste Methode, um den Wühlmausbestand sehr niedrig zu halten.    \nUnter geeigneten Voraussetzungen kann ein fix installierter Mäusezaun ein sehr wirksames Element bei der Bekämpfung von Wühlmausschäden sein. Die Zuwanderung der Nager wird damit stark erschwert.  \n\n\n\n\n\n\n<!--http://wieselundco.ch/faszination-kleinraubtiere/wuehlmaeuse/104-bekaempfung-mit-verstand-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "2c72dd3114c4beabe73fdbeb791e7924",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Wiesel & Co am Zimmerberg\"\nimage: \"Wiesel_Logo_RGB_zugeschnitten_square.png\"\nlinks:\n  - label: GitHub\n    url: \"https://github.com/wieselundco/\"\nsite: distill::distill_website\n---\n\n<figure>\n<img src=\"https://user-images.githubusercontent.com/49158554/128779892-9b2bafca-513e-4ecc-b32b-5f3f08b461f1.jpg\" alt=\"Iltis\" id = \"ltis\">\n<figcaption>\nFoto von Susanne Heusser</a\n\n</figcaption>\n</figure>\n\n<p style=\"font-size: x-large; text-align: center;\">Das Projekt im Bezirk Horgen ZH war von 2014 bis 2021 aktiv.</h1>\n\n\n<p style=\"font-size: x-large; text-align: center;\">Unser Knowhow stellen wir gerne zur Verfügung.</h1>\n\n<img src=\"wieselundco_logo.png\" alt=\"Logo\">\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

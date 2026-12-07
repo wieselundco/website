@@ -1,0 +1,15 @@
+{
+  "hash": "5611490bf431e64bfc230fcc6729edbb",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Inspiration'\ndescription: |\n  Der Naturschutzverein Schönenberg (NVS) wurde durch die Stiftung Wieselnetz (WIN) auf die Thematik der Kleinraubtiere aufmerksam und realisierte mit deren Unterstützung von 2009-2012 ein Wieselprojekt auf ihrem Gemeindegebiet. \n  \n  Die Projektierung erfolgte so überzeugend, dass innert kurzer Frist die nötigen finanziellen Mittel zur Realisierung des Projekts von privaten wie öffentlichen Geldgebern gesprochen wurden.\ndate: 2014-01-28\nimage: haufenbau_2.jpg\n---\n\n\n<!-- <a href='http://www.nv-schoenenberg.ch/joomla/index.php' target='_blank'>{vsig}fotos/2014\\_01\\_28\\_NSV\\_Schoenenberg{/vsig}</a>   -->\n<!-- {vsig\\_c}0|haufenbau.jpg|Bau von Asthaufen nach -->\n<!-- Wieselnetz-Art|{/vsig\\_c}   -->\n<!-- {vsig\\_c}0|hermelin\\_fotofalle.jpg|Normalerweise sind Hermeline zu flink -->\n<!-- für die Fotofalle - dieser Nachweis bildet eine erfreuliche -->\n<!-- Ausnahme!|{/vsig\\_c}{vsig\\_c}0|iltis\\_spurenfalle.jpg|Ilits und Mäuse -->\n<!-- haben Spuren hinterlassen|{/vsig\\_c} -->\n\nInteressierten Lesern steht der Schlussbericht des Projekts zum [Download](Schlussbericht_Schoenenberg.pdf) bereit. Die Website des\n<a href='http://www.nv-schoenenberg.ch/' target='_blank'>Naturschutzvereins Schönenberg</a> vermittelt zudem eindrückliche Bilder und Worte.\n\n  \nDas erfolgreiche Projekt zeigte schon während seiner Laufzeit Wirkung in\nden benachbarten Naturschutzvereinen. Die wertvollen Erfahrungen und\nKontakte erleichterten es, nach Abschluss des offiziellen Rahmens 2012\nweitere Aktionen zusammen mit Naturschutz Wädenswil auf\ndessen Gemeindegebiet zu realisieren. Innert Jahresfrist einigten sich\ndie Naturschutzvereine des Bezirks Horgen auf eine Zusammenarbeit\nzugunsten der Kleinraubtiere und gaben der [Trägerschaft von Wiesel &\nCo](/ueber-uns/27-die-traegerschaft-wir-stellen-uns-vor/) am Zimmerberg\ndie nötige Verankerung in der ganzen Region.\n\n\n\n<!--http://wieselundco.ch/projekt/ausgangslage/11-das-wieselfoerderprojekt-der-gemeinde-schoenenberg-2009-2012-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

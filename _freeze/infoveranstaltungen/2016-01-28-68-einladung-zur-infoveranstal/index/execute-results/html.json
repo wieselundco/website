@@ -1,0 +1,15 @@
+{
+  "hash": "b9fe5984269b7937456f2f58617e2dd1",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Einladung zur Infoveranstaltung am Mi 10. Februar'\ndescription: |\n  Landbesitzer und Anwohner freuen sich über ein gesundes Ökossystem, wozu auch Kleinraubtiere gehören.  Kommt dazu, dass eine Wieselfamilie 1-2 dicke Schermäuse pro Tag vertilgt und somit die Bestände der Wühlmäuse regulieren kann. \n  \n  Unterstützen also auch Sie die Massnahmen von Wiesel & Co! Das am Wiesel & Co Workshop im Januar 2015 diskutierte Bonus-System ist nun spruchreif.  \n  \n  Wir möchten Ihnen die Möglichkeiten persönlich vorstellen und auch draussen am Beispiel zeigen.   \n    \n  Sie sind am Mittwoch 10. Februar herzlich zur Infoveranstaltung und kostenlosem Mittagessen eingeladen. \ndate: 2016-01-28\nimage: 0100a_b_20150131_003.JPG\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](0100a_b_20150131_265_0.2.jpg){width=499}\n:::\n:::\n\n\nDie Veranstaltung richtet sich insbesondere an Bewirtschafter und Besitzer von Grünland am Rand bzw. ausserhalb der Siedlungszentren.   Start ist um 10 Uhr im Hofraum des Schluchtalhofes, Obere Bergstrasse 119, Wädenswil Bitte bis spätestens Samstag 6. Februar anmelden (044 500 52 82 / keller@wieselundco.ch) \n\nUnterstützen also auch Sie die Massnahmen von Wiesel & Co!\n\n  \nDas am Wiesel & Co Workshop im Januar 2015 diskutierte Bonus-System ist\nnun spruchreif.\n\nWir möchten Ihnen die Möglichkeiten persönlich vorstellen und auch\ndraussen am Beispiel zeigen.\n**Bitte bis spätestens Samstag 6. Februar anmelden** (044 500 52 82 /\n<keller@wieselundco.ch>) unter Angabe von \n\n-   Anzahl & Name Teilnehmende\n-   Interessengruppe\n-   mit / ohne Mittagessen; Fleisch-/ Vegimenu\n\nProgramm \n\n- *10.00 Uhr* \tErläuterung Massnahmen, Bonus-System und Synergien mit DZV; Votum von Revierförster und Ackerbaustelle Wädenswil\n- *11.00 Uhr* \tFlurbegehung zu Strukturen im Waggital mit Res Stocker\n- *12.00 Uhr* \tMittagessen auf dem Schluchtalhof\n- *13.00 Uhr* \tZusammenfassung, Fragen & Antworten;\n- Anschliessend persönliche Gespräche\n\n\nWir freuen uns über Ihre Teilnahme oder anderweitige Kontaktaufnahme!\n\n\n\n<!--http://wieselundco.ch/14-news/68-einladung-zur-infoveranstaltung-am-mi-10-februar-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

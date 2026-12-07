@@ -1,0 +1,8 @@
+---
+title: "Praktischer Naturschutz"
+listing:
+  contents: mithelfen-anpacken-mithelfen
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

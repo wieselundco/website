@@ -1,0 +1,8 @@
+---
+title: "Wiesel & Co Projekte"
+listing:
+  contents: wissenschaft-wiesel-co-projekte
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

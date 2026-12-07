@@ -1,0 +1,15 @@
+{
+  "hash": "f591b968a3f0e457c4d0d5101c6f3e68",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Erste Gross-Strukturen bei Gittermasten '\ndescription: |\n  Inspiriert durch die Stiftung Lebensraum Linthebene und in Zusammenarbeit mit interessierten Landwirten sowie swissgrid und den Elektrizitätswerken der Stadt Zürich (EWZ) kommt es in der Schlussphase des Projekts erfreulicherweise noch zu den geplanten Pilotmassnahmen: \n  \n     \n\ndate: 2021-01-23\nimage: 2020-11-18_115126_1500px.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](2019-12-16_152356_1000px.jpg){width=500}\n:::\n:::\n\n\n\nEs handelt sich um Gross-Strukturen im Bereich von\nGittermasten - [Hintergründe und Absichten sind hier\numrissen.](/projekt-massnahmen/132-gross-struktur/)\n\n  Wir sehen in den Gross-Strukturen bei Gittermasten oder vergleichbaren\nBewirtschaftungshindernissen ein grosses Potential für Trittsteinbiotope\nim Sinne der <a href=\"https://www.oekologische-infrastruktur.ch/\" target=\"_blank\">Ökologischen\nInfrastruktur.</a>  \n\n  Diese Gross-Strukturen sind je 1 bis 3 Aren gross.   \nAls Strukturen werden Gebüschgruppen, Haufen mit Wurzelstöcken,\nErdvertiefungen und Altgrasbereiche genutzt.  \nDiese Kombination kann nebst Kleinraubtieren auch Bodenbrütern,\nAmphibien oder Reptilien einen grossen Nutzen bringen.  \n\n  Die Gallerie zeigt die Erstellung und das erste Standjahr: \n\n  <!-- {gallery}bilder/Gross-Struktur{/gallery} -->\n \n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719653721395\" title=\"Gross-Struktur\"><img src=\"https://live.staticflickr.com/65535/51341171224_891a9840e0.jpg\" width=\"640\" height=\"480\" alt=\"Gross-Struktur\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n\n\n<!--http://wieselundco.ch/projekt/resultate/133-erste-mast-strukturen-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

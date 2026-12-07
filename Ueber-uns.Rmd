@@ -1,4 +1,0 @@
----
-title: "Über uns"
-listing: ueber-uns
----

@@ -1,0 +1,15 @@
+{
+  "hash": "7acd0f97180550fa97855e6119a9a0b5",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Mit Ferienpass Unterschlupf bauen'\ndescription: |\n  SchülerInnen der 4.-9 Klassen von Wädenswil sind im Rahmen des Ferienpass eingeladen, einen spannenden Tag im Sagenholz zu erleben. Wir werden uns mit Handsägen ausgerüstet in ein Waldstück am Aabach begeben und den dortigen Lebensraum der Kleinraubtiere aufwerten. \n  \n    Natürlich können wir zusammen so einiges über die faszinierenden Kleinraubtierarten Hermelin, Mauswiesel und Iltis erfahren.\ndate: 2016-02-26\nimage: IMG_0209_0.2.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](Iltis_Steinweid_Ah3.jpg){width=1024}\n:::\n:::\n\n\nOb später wohl ein Iltis in den von uns gebauten Deckungen Spuren\nhinterlassen wird? Dazu werden wir die gebauten Unterschlüpfe mit\nSpurentunneln versehen. \n\nZum Zmittag bräteln wir am Feuer.\n\n<a href='http://goo.gl/forms/p06Q4LO7VX' target='_blank'>Hier geht es zur Anmeldung</a> - wir\nfreuen uns auf junge Menschen, die einen aktiven und respektvollen Tag\nim Wald erleben möchten! \n\n \n\n\n\n<!--http://wieselundco.ch/14-news/70-mit-ferienpass-kleinstrukturen-bauen-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

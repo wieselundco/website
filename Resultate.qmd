@@ -1,0 +1,8 @@
+---
+title: "Resultate"
+listing:
+  contents: projekt-resultate
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

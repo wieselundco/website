@@ -1,0 +1,15 @@
+{
+  "hash": "1bb7f999e7e1d26fcb438b69b9899be4",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Monitoring der Kleinmusteliden in der Schweiz (CSCF)'\ndescription: |\n  Die kleineren Vertreter der Musteliden (Marderartigen) sind eine Artengruppe, über deren Verbreitung und Bestandesdichte in der Schweiz relativ wenig bekannt ist. Es handelt sich dabei um das Mauswiesel, das Hermelin und der Iltis, die alle seit 1988 gemäss Bundesgesetz über die Jagd geschützt sind. Damit fallen die früher über die Jagd und den Fang für diese Arten anfallenden Daten weg, die bei einer Beurteilung hilfreich sein können. Mit einem gesamtschweizerischen Monitoring soll deshalb Vorkommen dieser Arten besser erfasst und dokumentiert werden.\ndate: 2017-03-05\nimage: CSCF.png\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](CSCF.png){width=438}\n:::\n:::\n\n\nDa sich bei diesen heimlichen Arten ein gezielter Direktnachweis nicht\nsinnvoll realisieren lässt, erfolgen die Erhebungen mittels indirekten\nNachweis von Spuren (Abdrücke von Trittsiegeln) in speziell dazu im\nGelände ausgelegten Spurentunnel. Mit diesen Daten können Informationen\nüber die An- und Abwesenheit der Zielarten und über deren relativen\nHäufigkeiten erhoben werden (Marchesi et al., 2004b). Die Methode soll\nes erlauben, markante Populationsschwankungen zwischen den einzelnen\nKampagnen zu erfassen und Gebiete oder Landschaften mit einem Defizit im\nVorkommen auszuweisen. Ausserdem soll das Programm auch die Grundlage\nfür eine Beurteilung der Gefährdung der untersuchten Arten im Rahmen der\nRevision der Roten Liste der Säugetiere liefern (IUCN, 2001).\n\nEin im Herbst 2009 vom CSCF im Auftrag des BAFU im Kanton Freiburg\ndurchgeführter Pilotversuch zeigte die Praktikabilität der Methode auch\nüber grossräumige Gebiete (Capt & Marchesi, 2010). Für das Jahr 2010\nwurde deshalb eine Ausweitung auf die ganze Schweiz geplant und\numgesetzt. Es erfolgte eine Auswahl von 8 Untersuchungsgebieten nach\nfolgenden Kriterien: (1) repräsentative Verteilung über die 6\nbiogeografischen Regionen der Schweiz mit einem Schwergewicht auf das  \nMittelland, (2) Berücksichtigung der Gewässereinzugsgebiete für die\nGrenzziehung und (3) Berücksichtigung der gemäss CSCF-Datenbank\nbekannten  Verbreitungsdaten der letzten 20 Jahre. Die Abbildung 1 zeigt\ndie 8 bearbeiteten Gebiete.\n\n(direkt übernommen aus: Capt & Marchesi (2010): Monitoring der\nKleinmusteliden in der Schweiz. Resultate der Erhebungen von 2010)\n\n\n\n<!--http://wieselundco.ch/wissenschaft/externe-projekte/87-monitoring-der-kleinmusteliden-in-der-schweiz-cscf-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "7bf501da8b8ee470a2499d15da272774",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Plandarstellung zum Massnahmenstand Ende 2016'\ndescription: |\n   Die kartografische Darstellung zeigt den fulminanten Start in die Phase 2 mit weit über 100 realisierten Lebensraumaufwertungen bis Ende des Jahres 2016.  \n  \n    Es lassen sich interessante Aspekte darstellen: \n  \n    \n    \ndate: 2017-01-22\nimage: ausschnitt_MnGIS16.JPG\n---\n\n   Über die Schaltfläche Layer kann z.B. unser Planungsinstrument mit den schematischen Vernetzungskorridoren angezeigt werden.  \n     \n   <iframe src=\"/maps/map_massnahmen.html\" width=\"100%\" height=\"500px\" frameborder=\"0\"></iframe>\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](ausschnitt_MnGIS16.JPG){width=250}\n:::\n:::\n\n\n\n\n\n\n<!--http://wieselundco.ch/projekt/resultate/100-massnahmenstande-ende-2016-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

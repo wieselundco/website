@@ -1,0 +1,15 @@
+{
+  "hash": "7c50f5fb1cb9bfec51b8e730435b9fe1",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Exkursion: Resultate bis dato'\ndescription: |\n  Sonntag 12. November. Treffpunkt: 12.25 Uhr, Haltestelle Schönenberg, Tanne  2014 ist das Projekt zur Kleinraubtierförderung gestartet und seit 2 Jahren befindet es sich nun in der Umsetzungsphase. \n  \n    Wem die Erkenntnisse aus dem Zwischenbericht 2015/16 zu wenig aktuell und fassbar sind, der ist ganz herzlich eingeladen zu einem Augenschein in der Landschaft draussen.  \ndate: 2017-11-07\nimage: 023_abMaerz2017.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](Cdy00010.JPG){width=1296}\n:::\n:::\n\n\n**Sonntag 12. November. Treffpunkt: 12.25 Uhr, Haltestelle Schönenberg,\nTanne**\n\n**2014 ist das Projekt zur Kleinraubtierförderung gestartet und seit 2\nJahren befindet es sich nun in der Umsetzungsphase.**\n\n**Wem die Erkenntnisse aus dem Zwischenbericht\n2015/16 zu\nwenig aktuell und fassbar sind, der ist ganz herzlich eingeladen zu\neinem Augenschein in der Landschaft draussen.**\n\nAuf der ausgedehnten Begehung von der Tanne Schönenberg bis ins Zentrum\nvon Wädenswil zeigt sich uns ein repräsentativer Querschnitt von\nLebensraumaufwertungen, die bisher getätigt werden konnten. Im Weiteren\nwird thematisiert, wie es um das Erreichen der hochgesteckten Ziele\nsteht und wie Wiesel & Co auf die Massnahmen ansprechen.  \n  \nZum Abschluss sind wir beim mitwirkenden Obstbauern Jürg Rellstab zum\nApéro eingeladen.\n\n  \n  \n**Anreise**: Bhf. Wädenswil ab 12.15 Uhr, Bus 160 bis Haltestelle\nSchönenberg,\nTanne \n\n**Ausrüstung:** Wanderschuhe, ev. Feldstecher.\n\n**Endpunkt:** Speerstrasse, Wädenswil. Ca. 16:30 Uhr.\n\nLeitung: Stefan Keller\n\n\n\n<!--http://wieselundco.ch/2-uncategorised/102-exkursion-12-nov-resultate-bis-dato-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "600d70a5e53b2fca4932b00b6702a18a",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Umsetzungsphase bis Mitte 2021'\ndescription: |\n  Dank dem Erfolg der konzeptionellen ersten Projektphase (vgl. Schlussbericht Phase 1) konnte Wiesel & Co am Zimmerberg Ende 2015 wie geplant in die Umsetzungsphase starten.\n  \n  Sie konnte von den Resultaten aus dem ersten Projektjahr profitieren; Kontakte mit verschiedenen Interessengruppen, Planungsinstrumente und Know-How bei der Erstellung von Massnahmen in der Landschaft sowie bei der Wirkungskontrolle waren beste Voraussetzung dafür. \n  \n  Das Projekt wurde am 31. Mai 2021 beendet. \n  \n  Den Beschrieb der Phase 2 inkl. der referenzierten Anhänge finden Sie nachfolgend - den Schlussbericht unter der Rubrik Resultate:\ndate: 2016-01-18\nimage: 0100a_b_20150131_099_02.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](0100a_b_20150131_194_02.jpg){width=418}\n:::\n:::\n\n\n-   [Phase 2: Projektbeschrieb](WiCoZ_Phase_2_Projektbeschrieb.pdf)\n-   [Anhang A - Schlussbericht Phase 1](AnhangA_WiCoZ_Phase_1_Schlussbericht_2015_06_20.pdf)\n-   [Anhang B - Lebensraumanalyse](AnhangB_Ratnaweera_Tutorial_II_red.pdf)\n-   [Anhang C - Patch- und Vernetzungsplanung](AnhangC_Patch_Vernetzungsplanung.pdf)\n-   [Anhang D - Strukturen in der Direktzahlungsverordnung und in    Label-Programmen](Strukturen_DZV_Label_Staeheli2016.pdf)\n-   [Anhang E - Massnahmenliste Landschaftsqualitätsprojekt Zürich Süd](AnhangE_massnahmenliste_lqp_sued.pdf)\n-   [Anhang F - Bonussystem](Bonussystem_WiCoZ.pdf)\n\n  Gemäss Projektbeschrieb der Phase 2 war das bisherige offizielle Projektende der 31. Mai 2020. Es ist eine Tatsache, dass die Trägerschaft gut mit seinem Budget\ngehaushaltet und dennoch bereits viele seiner Ziele erreicht hatte.   \nDies erlaubte dem Projekt bei gleichbleibendem Finanzierungsplan und\nunveränderten Projektzielen 1 Jahr länger die Lebensräume von Wiesel &\nCo zu vernetzen.\n\n[Unsere Partner](/ueber-uns/7-partner) hatten nichts dagegen einzuwenden.\nWir bedanken uns für Ihr Vertrauen.\n\nDie Trägerschaft konnte sich somit auf ein zusätzliches produktives\nProjektjahr freuen. Der Fokus lag u.a.  auf der Sanierung von\nFeldscheunen, der Erarbeitung von Grossstrukturen und der Durchführung\nvon Wieselwerken mit Schulklassen.  \nDahingehend profitierten alle Interessengruppen von dem, was das Projekt\nschon an Grundlagen geschaffen hatte und in der Endphase noch vollenden\nbzw. abrunden konnte.\n\n\n\n<!--http://wieselundco.ch/projekt/ausgangslage/66-beschrieb-umsetzungsphase-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

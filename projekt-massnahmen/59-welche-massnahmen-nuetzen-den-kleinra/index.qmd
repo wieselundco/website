@@ -1,0 +1,24 @@
+---
+title: 'Welche Massnahmen nützen den Kleinraubtieren?'
+description: |
+  Da Wiesel heutzutage immer weniger feindsichere Unterschlüpfe und Aufzuchtstätten sowie Deckung bietende Strukturen in der Landschaft vorfinden, ist es für diese zierlichen Mäusejäger schwierig zu überleben. An vielen Orten werden sie immer seltener. 
+date: 2021-08-06
+image: wieselfoerdermassnahmen.png
+---
+
+
+```{r , echo = FALSE}
+knitr::include_graphics('wieselfoerdermassnahmen.png', error = FALSE) #images/bilder/diverse/wieselfoerdermassnahmen.png
+```
+
+[Das Heft von Agrofutura und WIN Wieselnetz](http://wieselnetz.ch/wp-content/uploads/2018/02/Heft_Wieselfoerdermassnahmen_D_Ed2_CMYK.pdf) zeigt auf, mit welchen Massnahmen man Wiesel fördern und gleichzeitig Mäuseprobleme längerfristig unter Kontrolle halten kann. Wiesel & Co am Zimmerberg förderte im Bezirk Horgen u.a. die im Heft beschriebenen Massnahmen. Die Wahl erfolgte zusammen mit dem Landeigner bzw. -bewirtschafter situationsabhängig. Die Naturschutzvereine der Trägerschaft unterstützten die Realisierung beratend, tatkräftig und bei ausgewählten Massnahmen zudem finanziell.
+
+WiCoZ ist der Meinung, dass Klein- und Grossstrukturen nicht dogmatisch nach Schema X gebaut werden sollen; Schliesslich sind die unzähligen Organismen unseres Ökosystems auf die Koexistenz sehr unterschiedlicher Teillebensräume angewiesen.  Erfahren Sie in den folgenden Beiträgen, wie einzelne Typen von Deckungsstrukturen für Wiesel & Co besonders wirkungsvoll werden. Kleine Empfehlungen zur Vorgehensweise bei der Anlage können den Unterschied ausmachen, dass sich die Zielarten wirklich ansiedeln.  
+
+```{r,results='asis', echo = FALSE}
+
+
+
+```
+
+<!--http://wieselundco.ch/projekt/massnahmen/59-welche-massnahmen-nuetzen-den-kleinraubtieren-am-zimmerberg-->

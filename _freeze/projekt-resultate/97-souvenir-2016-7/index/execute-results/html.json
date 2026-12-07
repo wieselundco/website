@@ -1,0 +1,15 @@
+{
+  "hash": "4c49aeb0f968537fb6cd817056a352bc",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Souvenir! Taten der Saison 2016/7.'\ndescription: |\n  Der Rückblick auf die Saison lohnt auch dieses Jahr! \n  \n  Engagierte Naturfreunde sorgten für weitere Dutzende Aufwertungsmassnahmen und zwar an 16 Orten im Bezirk Horgen. \n  \n  Seit dem Frühjahr 2016 bieten damit stolze 174 neu erstellte Asthaufen, Winterquartiere, Gebüschgruppen und Gross-Strukturen Wiesel & Co Unterschlupf.\ndate: 2017-06-21\nimage: 027_abMaerz2017.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](63_steinweid_red.jpg){width=600}\n:::\n:::\n\n\n[Wie bereits\nberichtet](/projekt-resultate/94-feldscheunen-sanierung-2016-7/) starteten\nzudem erste Sanierungen von Feldscheunen. \n\nDie zunehmende Vernetzung der Lebensräume haben wir weitsichtigen\nLandwirten, Schulklassen, Jugendlichen von Jungwacht Blauring,\nLandschaftspflegern der öffentlichen Hand, interessierten\nKursteilnehmerInnen und vielen weiteren tollen Personen zu verdanken.\n\nDer Dank kommt denn auch direkt von den Kleinraubtieren, die schon\nwieder am einen oder anderen Ort ihre Abdrücke in den Spurenfallen\nhinterlassen haben...\n\nUnd jetzt zu den Souvenirs - in Form unverstaubter Bilder:\n\n<!-- {gallery}fotos/Saison\\_2016\\_7{/gallery} -->\n\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719611415557\" title=\"Saison_2016_7\"><img src=\"https://live.staticflickr.com/65535/51341450860_2e26f640ed.jpg\" width=\"640\" height=\"480\" alt=\"Saison_2016_7\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n\n\n<!--http://wieselundco.ch/projekt/resultate/97-souvenir-2016-7-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "b68b12f1fecdce9c2fd0d437a6b5d290",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Einladung zum Strukturenbau am 14. April'\ndescription: |\n  Am Samstag 14. April ab 10.15 Uhr nehmen wir uns u.a. der Herausforderung \"Zugerstrasse\" an. Durchschnittlich 17'000 Fahrzeuge verkehren täglich über die Hirzel Passstrasse. Da u.a. Kleinraubtiere gelegentlich die Strasse  queren müssen, versuchen wir Deckungsmöglichkeiten entlang der Strasse zu schaffen. Somit haben sie eine Alternative zur \"Flucht nach vorne\", wenn ein Fahrzeug naht.  \ndate: 2018-03-15\nimage: P9200016_red.jpg\n---\n\nDer Landwirt in der Kräh (Horgen) freut sich aber auch über tatkräftige Unterstützung, um die nützlichen Mäusejäger mittels Strukturenbau näher an die \"geplagten\" Wiesen heranzuführen.   Damit wir den Aktiven einen Zmittag offerieren können, ist eine Anmeldung bis 12. April erwünscht.  [DOWNLOAD DETAILS AKTIONSTAG KRÄH HORGEN](2018_04_14_Einladung_Kraeh.pdf)\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](18_Ausee.jpg){width=600}\n:::\n:::\n\n\n\n\n\n\n<!--http://wieselundco.ch/2-uncategorised/111-strukturenbau-14-april-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

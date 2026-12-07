@@ -1,0 +1,8 @@
+---
+title: "Ausgangslage und Ziele"
+listing:
+  contents: projekt-ausgangslage
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

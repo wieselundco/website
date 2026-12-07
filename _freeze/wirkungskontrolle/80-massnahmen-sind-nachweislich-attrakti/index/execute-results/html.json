@@ -1,0 +1,15 @@
+{
+  "hash": "36559bde9c8115e2689caf4a0451b984",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Massnahmen sind nachweislich attraktiv'\ndescription: |\n  Gut zwei Dutzend Standorte konnte das Projekt im Winterhalbjahr 2015/16 aufwerten - 8 davon statteten wir mit Spurentunneln aus. \n  \n  Obwohl im letzten Sommerhalbjahr vielerorts Zurückhaltung beim Aufwand für die Wirkungskontrolle geübt wurde, das nasse Wetter zudem die Papiere schädigte und damit die Ergebnisse wissenschaftlichen Zwecken nicht ganz gerecht wurden, liessen sich die BetreuerInnen der Spurentunnel positiv überraschen:\ndate: 2017-01-31\nimage: rebekkaIltis.PNG\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](2017-01-3103.14.09_red.jpg){width=600}\n:::\n:::\n\n\nAn der Hälfte der Standorte wurde mindestens eine der Zielarten Iltis\noder Hermelin festgestellt.\n\nAn zwei Standorten konnten zudem Siebenschläfer nachgewiesen werden.\n\nBei den untersuchten Massnahmentypen handelt es sich hauptsächlich um\nAsthaufen, zum Teil aber auch um Gebüschgruppen und Winterquartiere.\n\nHier gehts\nzur [Tabelle](WK_Master_2016.xlsx)\n\nUnterdessen wird intensiv an der Weiterentwicklung der Nachweismethodik\ngeforscht und getüftelt. In wenigen Monaten werden wir weitere Details\nPreis geben können. \n\n \n\n\n\n<!--http://wieselundco.ch/projekt/resultate/80-massnahmen-sind-nachweislich-attraktiv-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

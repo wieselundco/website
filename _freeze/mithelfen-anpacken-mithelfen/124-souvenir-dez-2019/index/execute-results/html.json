@@ -1,0 +1,15 @@
+{
+  "hash": "97741efc9069a60483f3cb859c070070",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Impressionen von den Dezember-Aktionen'\ndescription: |\n  Zeit für Impressionen von unseren Aktionstagen! Schliesslich folgen auf all die Einladungen jeweils gefreute Aktivitäten mit Erwachsenen sowie Kindern. Persönliche Gespräche, fachlicher Austausch, Gärtnerarbeiten und warme Verpflegung - alles hat seinen Platz. \n  \n    Die Aktionstage im Dezember waren wieder abwechslungsreich... \n  \n    Sehen Sie selbst:\ndate: 2019-12-21\nimage: 2019-12-07_134428_red.jpg\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](z-buelenebnet_55.jpg){width=282}\n:::\n:::\n\n\nIm Chrutzelenmoos konnten wir erfolgreich mit einem erfahrenen\nBaggerführer und Landwirten ans Werk gehen. Die Bestockung um das\nbaufällige Torfhüttli wurde mit dem nötigen Fingerspitzengefühl\nausgestockt, so dass die Fundamente intakt blieben für die kommende\nSanierung. Mit den anfallenden Ästen, Stämmen und Wurzelstöcken\nschichteten die Teilnehmenden 2 ansehnliche Deckungsstrukturen für\nWiesel & Co.  \nWir können gespannt sein, ob nach der Instandstellung im Hüttli einst\nein Turpenstech-Apparat aus der Kriegszeit ausgestellt werden wird. \n\nIn der Büelenebnet rodete der Grundbesitzer von Hand die Brombeerflächen\nin einem Feldgehölz, so dass am Aktionstag der Weg frei war für\nökologische Aufwertungen:  \nHasel wurden auf Stock gesetzt und auf ihren Strünken ein Astwall\nangelegt, der als Lebensraum dient. Diverse heimische Sträucher wurden\nim Feldgehölz ergänzt, so dass unter den grossen Bäumen (Eiche, Kirsche,\nWeide) in Zukunft ein reichhaltiges Angebot an Blüten, Blättern und\nBeeren entsteht.   \nJust am Morgen des Aktionstag beglückte uns der Besuch eines weissen\nHermelins, das die bestehenden Strukturen aufsuchte.  \nVielen Dank allen aktiven Personen - insbesondere den Kids, die mit viel\nElan gesägt und Nistkammern gebaut haben!\n\nFolgend die Impressionen, welche z.T. Volker Jäger beisteuerte - vielen\nDank dafür!\n\n<!-- {gallery}fotos/Aktionstage\\_Dez\\_2019{/gallery} -->\n<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/193617721@N08/albums/72157719610849007\" title=\"Aktionstage_Dez_2019\"><img src=\"https://live.staticflickr.com/65535/51339493872_cdfb60705b_z.jpg\" width=\"640\" height=\"480\" alt=\"Aktionstage_Dez_2019\"></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>\n\n\n\n<!--http://wieselundco.ch/projekt/resultate/124-souvenir-dez-2019-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

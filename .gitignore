@@ -6,3 +6,6 @@ articles/.xml
 images.zip
 images/
 _*/**/.html
+
+/.quarto/
+**/*.quarto_ipynb

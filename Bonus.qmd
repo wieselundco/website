@@ -1,0 +1,8 @@
+---
+title: "Bonus System"
+listing:
+  contents: projekt-1-1-untersuetzung
+  type: default
+  sort: "date desc"
+  date-format: "DD.MM.YYYY"
+---

@@ -1,0 +1,15 @@
+{
+  "hash": "fe54fa9b17455c94608cb576d0b44435",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: 'Wiesel-Patchwork (Wieselnetz)'\ndescription: |\n  „Wiesel-Patchwork“ war ein Pilotprojekt zur Förderung von Hermelin- und Mauswiesel-Populationen im Kanton Aargau (Schweiz) und zur Entwicklung und Prüfung der angewandten Methoden. Dabei stand von Anfang an die Förderung und Stützung ganzer Populationen im Fokus, unter Berücksichtigung der natürlichen zeitlichen und räumlichen Dynamik.\ndate: 2017-03-05\nimage: WIN_patchwork.png\n---\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](WIN_patchwork.png){width=296}\n:::\n:::\n\n\n-   Als erstes wurden Populationsraumanalysen durchgeführt und die\n    Zielpopulation ausgewählt.\n-   Als nächstes folgten konkrete Lebensraumaufwertungen in ausgewählten\n    Patches oder Habitatflecken sowie die Verbesserung der Vernetzung.\n    Für die Umsetzung der Massnahmen arbeiteten wir eng mit\n    Naturschutzvereinen, Jagdgesellschaften, Landwirten und anderen\n    interessierten Kreisen zusammen.\n-   Erfolgskontrolle Wiesel-Patchwork: Die Besiedlung neuer und\n    verbesserter Patches und Vernetzungsachsen wurde in der dritten\n    Projektphase erfasst. Dynamische Prozesse in der Population sollten\n    besser erkennbar werden. Wichtig waren Ergebnisse über die\n    Wirksamkeit einzelner Massnahmen und die Bedeutung ihrer Merkmale.\n\nDas Projekt ist im Wesentlichen abgeschlossen und im Schlussbericht\n„Wiesel Patchwork Seetal (Aargau)“ publiziert.\nErgänzungen der aufgewerteten Flächen oder Verbesserungen und Unterhalt\nvon schon getroffenen Massnahmen können aber auch in Zukunft dazukommen.\n\n(Direkt übernommen von:\n<a href='http://wieselnetz.ch/de/projekte-win/praxisprojekte/)' target='_blank'>www.wieselnetz.ch</a>)\n\n\n\n<!--http://wieselundco.ch/wissenschaft/externe-projekte/90-stiftung-wieselnetz-win-wiesel-patchwork-->\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

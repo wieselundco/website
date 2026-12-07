@@ -1,18 +1,10 @@
-.distill-site-nav {
+.navbar {
   background-color: #014E72;
 }
 
-d-article a {
+main a {
   border-bottom: 2px solid #E3865B;
   text-decoration: none;
-}
-
-.nav-search {
-    font-size: large;
-}
-
-.nav-right {
-    color: #E3865B;
 }
 
 #iltis {
@@ -20,8 +12,4 @@ d-article a {
   margin-left: auto;
   margin-right: auto;
   width: 50%;
-}
-
-.publishedDate{
-  visibility: hidden;
 }

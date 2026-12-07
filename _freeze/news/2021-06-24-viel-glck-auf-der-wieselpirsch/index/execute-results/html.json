@@ -1,0 +1,15 @@
+{
+  "hash": "3ae8a395dadbba80ab6c76e0076174be",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Viel Glück auf der Wieselpirsch\"\ndescription: |\n  Sichtungen von Wiesel & Co brauchen etwas Glück.\n  \n  Aufgrund ihrer Kurzlebigkeit und ihrem besonderen Aktivitätsrhythmus sind gezielte Beobachtungen dieser Tierarten schwierig.\n  \n  Dennoch lohnt sich eine Pirsch, wenn sie auf den beschriebenen Wegen gehen und die Sinne schärfen!\n  \ndate: 2021-06-24\nimage: wieselprisch_intro.jpg\n---\n\nDie <a href='https://map.wanderland.ch/?lang=de&p=&route=all&photos=yes&logo=yes&season=summer&resolution=1.01&E=2692342&N=1226467&bgLayer=pk&layers=Wanderland%2CStation&trackId=6665128' target='_blank'>Zwei-Seeli-Tour</a> führt durch die Hügellandschaft zwischen Hütten, Schönenberg und Samstagern.\n\n[Flyer BirdLifeZürich](BirdLifeZurich-Wieselpirsch.pdf)\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](wieselpirsch.jpg){width=894}\n:::\n:::\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
