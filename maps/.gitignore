@@ -1,0 +1,5 @@
+*.duckdb
+Rplots.pdf
+snowflake.log
+index.R
+.env
