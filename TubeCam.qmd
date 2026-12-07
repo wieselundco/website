@@ -2,7 +2,8 @@
 title: "TubeCam"
 listing:
   contents: wissenschaft-tubecam
-  type: default
+  type: grid
   sort: "date desc"
-  date-format: "DD.MM.YYYY"
+  fields: [title, description, image]
+  max-description-length: 150
 ---

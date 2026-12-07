@@ -2,7 +2,8 @@
 title: "Mensch und Wiesel"
 listing:
   contents: faszination-kleinraubtiere-mensch-wiesel
-  type: default
+  type: grid
   sort: "date desc"
-  date-format: "DD.MM.YYYY"
+  fields: [title, description, image]
+  max-description-length: 150
 ---

@@ -2,7 +2,8 @@
 title: "Wühlmäuse im Griff?"
 listing:
   contents: faszination-kleinraubtiere-wuehlmaeuse
-  type: default
+  type: grid
   sort: "date desc"
-  date-format: "DD.MM.YYYY"
+  fields: [title, description, image]
+  max-description-length: 150
 ---

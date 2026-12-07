@@ -3,7 +3,7 @@ title: "Wiesel & Co am Zimmerberg"
 ---
 
 <figure>
-<img src="128779892-9b2bafca-513e-4ecc-b32b-5f3f08b461f1.jpg" alt="Iltis" id="ltis">
+<img src="128779892-9b2bafca-513e-4ecc-b32b-5f3f08b461f1.jpg" alt="Iltis" id="iltis">
 <figcaption>
 Foto von Susanne Heusser
 </figcaption>
@@ -13,4 +13,4 @@ Foto von Susanne Heusser
 
 <p style="font-size: x-large; text-align: center;">Unser Knowhow stellen wir gerne zur Verfügung.</p>
 
-<img src="Wiesel_Logo_RGB_zugeschnitten_400px.png" alt="Logo">
+<img src="Wiesel_Logo_RGB_zugeschnitten_400px.png" alt="Logo" id="logo">

@@ -12,9 +12,17 @@ main a {
   text-decoration: none;
 }
 
+#logo {
+  width: 100%;
+}
+
+.quarto-listing-default .metadata:has(a:empty) {
+  display: none;
+}
+
 #iltis {
   display: block;
   margin-left: auto;
   margin-right: auto;
-  width: 50%;
+  /* width: 50%; */
 }
