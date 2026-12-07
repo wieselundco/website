@@ -14,9 +14,9 @@ params:
   editurl: https://github.com/wieselundco/website/edit/master/
 ---
 
-<a href="https://zhaw.maps.arcgis.com/apps/Viewer/index.html?webmap=403ac2f6e28f48fc9b954a3ea2648f21" target="_blank">**Das
-Resultat kann hier online begutachtet
-werden.**</a>
+<!-- TODO: find the habitat suitability raster data (LRA) and recreate this map — original ZHAW ArcGIS map is no longer available -->
+
+**Die interaktive Karte ist leider nicht mehr verfügbar.**
 
 Für Rückfragen zur Entstehungsweise und für Ihre Rückmeldungen
 zur Karte kontaktieren Sie bitte Nils Ratnaweera

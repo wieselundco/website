@@ -22,7 +22,7 @@ params:
 
    Über die Schaltfläche Layer kann z.B. unser Planungsinstrument mit den schematischen Vernetzungskorridoren angezeigt werden.  
      
-   <a href="https://zhaw.maps.arcgis.com/apps/View/index.html?appid=ef50669618af4f12911246b67674fce4&extent=8.4012,47.1373,8.9506,47.3063" target="_blank">Plandarstellung öffnen</a> 
+   <iframe src="/maps/map_massnahmen.html" width="100%" height="500px" frameborder="0"></iframe>
 
 ```{r , echo = FALSE}
 knitr::include_graphics('ausschnitt_MnGIS16.JPG', error = FALSE) #images/bilder/GIS/ausschnitt_MnGIS16.JPG
