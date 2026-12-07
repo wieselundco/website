@@ -7,11 +7,11 @@ description: |
   
   
 date: 2014-01-25
-image: https://user-images.githubusercontent.com/49158554/129086886-0c180de4-7094-4dc0-aeeb-7806cfdac47c.jpg
+image: 129086886-0c180de4-7094-4dc0-aeeb-7806cfdac47c.jpg
 ---
 
 
-![](https://user-images.githubusercontent.com/49158554/129087253-f0971222-f391-48bb-a56e-068e1fa27c7a.jpg)
+![](129087253-f0971222-f391-48bb-a56e-068e1fa27c7a.jpg)
 
   Der Bezirk Horgen bietet als Projektperimeter mit seiner graslandbasierten Landwirtschaft den Zielarten grundsätzlich gute Voraussetzungen.
 

@@ -7,13 +7,13 @@ description: |
   
   Erfahren Sie mehr und machen Sie sich ein Bild von den Sanierungen.
 date: 2021-08-12
-image: https://user-images.githubusercontent.com/49158554/129364027-619afe7b-d105-45bf-842a-20a833fadfa6.jpg
+image: 129364027-619afe7b-d105-45bf-842a-20a833fadfa6.jpg
 ---
 
 [Diese Hintergründe und Rahmenbedingungen](/projekt-massnahmen/62-wir-unterstuetzen-die-instanstellung-/) begleiteten uns bei der Instandstellung und Aufwertung von Feldscheunen. 
 In den vergangenen Monaten zeigten die Besitzer erneut viel Eigenleistungen, so dass man von einem langfristigen Erhalt dieser für Natur & Landschaft wertvollen Objekte ausgehen kann.
 
-![](https://user-images.githubusercontent.com/49158554/128791183-69f69152-4a43-4ae4-aa13-73737174a43e.jpg)
+![](128791183-69f69152-4a43-4ae4-aa13-73737174a43e.jpg)
 
 
 Zum Projektabschluss sind 8 von 10 zum Ziel gesetzten Feldscheunensanierungen erfolgt, wobei uns verhältnismässig viel weniger finanzielle Mittel zur Verfügung standen als erwartet. 

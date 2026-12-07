@@ -5,12 +5,12 @@ description: |
   
   Folgend einige Artikel und Verweise auf lesens- oder sehenswerte Publikationen: 
 date: 2021-06-04
-image: https://user-images.githubusercontent.com/49158554/129121007-6ce0a617-2888-4f96-a1e6-0662ae97aca4.jpg
+image: 129121007-6ce0a617-2888-4f96-a1e6-0662ae97aca4.jpg
 ---
 
 - [Dezember 2015, Zürichsee-Zeitung "Regierungsrat unterstützt regionales Wieselprojekt - Horgen - zsz.pdf](https://github.com/wieselundco/website/files/6971985/Horgen_.Regierungsrat.unterstutzt.regionales.Wieselprojekt.-.Horgen.-.zsz.pdf)
 
-- <a href="https://user-images.githubusercontent.com/49158554/129247794-b5b1acbe-f25d-4777-b64d-a104528a1bc6.jpg" target="_blank">Februar 2015, Zürichsee-Zeitung "Wie die Wiesel im Bezirk überleben sollen"</a> 
+- <a href="129247794-b5b1acbe-f25d-4777-b64d-a104528a1bc6.jpg" target="_blank">Februar 2015, Zürichsee-Zeitung "Wie die Wiesel im Bezirk überleben sollen"</a> 
 
 - [Januar 2016, Zürcher Bauer, Hinweis Infoveranstaltung](https://github.com/wieselundco/website/files/6982530/Abdruck.Veranstaltungshinweis.pdf)
 
@@ -34,7 +34,7 @@ image: https://user-images.githubusercontent.com/49158554/129121007-6ce0a617-288
 
 - <a href="https://www.zsz.ch/neues-netzwerk-soll-natur-am-linken-seeufer-foerdern-822039542417" target="_blank">August 2021, Zürichsee-Zeitung "Neues Netzwerk soll Natur am linken Seeufer fördern" (Abo)</a> 
 
-![](https://user-images.githubusercontent.com/49158554/129121054-4eb7d66e-e581-4012-ab17-8f7526bcbe47.JPG)
+![](129121054-4eb7d66e-e581-4012-ab17-8f7526bcbe47.JPG)
 
 ```{r,results='asis', echo = FALSE}
 

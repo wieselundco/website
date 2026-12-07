@@ -23,7 +23,7 @@ Ausführlicher sind sie beschrieben im 2021 erschienenen <a href="https://www.ha
   
     
   <div class="l-body-outset">
-<p><img src="https://user-images.githubusercontent.com/49158554/129403256-98bb4d87-9293-4530-bde9-63ee70300766.PNG" style="width: 100%"></p>
+<p><img src="129403256-98bb4d87-9293-4530-bde9-63ee70300766.PNG" style="width: 100%"></p>
 </div>
 
 

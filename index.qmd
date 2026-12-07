@@ -3,7 +3,7 @@ title: "Wiesel & Co am Zimmerberg"
 ---
 
 <figure>
-<img src="https://user-images.githubusercontent.com/49158554/128779892-9b2bafca-513e-4ecc-b32b-5f3f08b461f1.jpg" alt="Iltis" id="ltis">
+<img src="128779892-9b2bafca-513e-4ecc-b32b-5f3f08b461f1.jpg" alt="Iltis" id="ltis">
 <figcaption>
 Foto von Susanne Heusser
 </figcaption>

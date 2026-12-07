@@ -5,7 +5,7 @@ description: |
   
   Der vorliegende, bebilderte Schlussbericht fasst die Errungenschaften zusammen, bilanziert die gesetzten Projektziele und wagt einen kurzen Ausblick.
 date: 2021-09-20
-image: https://user-images.githubusercontent.com/49158554/129113794-021c7424-07d7-49f8-a36f-6380e39b8a83.jpg
+image: 129113794-021c7424-07d7-49f8-a36f-6380e39b8a83.jpg
 ---
 
 Ergänzend zum Schlussbericht vertiefen die [publizierten Projekt-Videos](/news/2021-08-11-sehenswerte-projekt-videos-mit-interviews-uvm/) die Impressionen und den Ausblick in die Zukunft von Wiesel & Co am Zimmerberg.

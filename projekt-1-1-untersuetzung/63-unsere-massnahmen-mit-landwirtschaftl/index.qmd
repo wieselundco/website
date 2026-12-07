@@ -9,7 +9,7 @@ image: hermelin_mit_beute.jpg
 
 ---
 
-![](https://user-images.githubusercontent.com/49158554/129100339-ac526756-595d-48d4-b9c5-286bab419e6f.jpg)
+![](129100339-ac526756-595d-48d4-b9c5-286bab419e6f.jpg)
 
   Strukturen werden z.T. auch für Label vorausgesetzt. Das extra [vom
 Strickhof Lindau erstellte
