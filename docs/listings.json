@@ -56,18 +56,19 @@
     ]
   },
   {
-    "listing": "/News.html",
+    "listing": "/Mensch-und-Wiesel.html",
     "items": [
-      "/news/2021-08-11-das-ende-vom-anfang-naturnetz-zimmerberg-wird-aufgebaut/index.html",
-      "/news/2021-08-11-sehenswerte-projekt-videos-mit-interviews-uvm/index.html",
-      "/news/2021-09-20-schlussbericht/index.html",
-      "/news/2021-08-12-gesamtschau-der-wirkungskontrolle/index.html",
-      "/news/2021-08-11-effekt-der-faunagerechten-sanierung-des-durchlasses-zugerstrasse/index.html",
-      "/news/2021-06-24-viel-glck-auf-der-wieselpirsch/index.html",
-      "/news/2021-04-19-138-atlas-der-saeugetiere/index.html",
-      "/news/2019-12-26-127-projektverlaengerung/index.html",
-      "/news/2016-01-29-69-souvenir-helferessen/index.html",
-      "/news/2014-01-29-15-paul-marchesi-ist-verstorbe/index.html"
+      "/faszination-kleinraubtiere-mensch-wiesel/115-vernetzungsideen/index.html",
+      "/faszination-kleinraubtiere-mensch-wiesel/25-braun-weisses-hermelin-in-kilchberg/index.html",
+      "/faszination-kleinraubtiere-mensch-wiesel/8-gemischtes-doppel/index.html"
+    ]
+  },
+  {
+    "listing": "/Beobachtungen.html",
+    "items": [
+      "/mithelfen-anpacken-beobachtung/33-eine-beobachtung-melden-3/index.html",
+      "/mithelfen-anpacken-beobachtung/39-zur-interaktiven-karte/index.html",
+      "/mithelfen-anpacken-beobachtung/28-warum-und-wozu-hilft-meine-sichtungs-/index.html"
     ]
   },
   {
@@ -81,19 +82,18 @@
     ]
   },
   {
-    "listing": "/Beobachtungen.html",
+    "listing": "/News.html",
     "items": [
-      "/mithelfen-anpacken-beobachtung/33-eine-beobachtung-melden-3/index.html",
-      "/mithelfen-anpacken-beobachtung/39-zur-interaktiven-karte/index.html",
-      "/mithelfen-anpacken-beobachtung/28-warum-und-wozu-hilft-meine-sichtungs-/index.html"
-    ]
-  },
-  {
-    "listing": "/Mensch-und-Wiesel.html",
-    "items": [
-      "/faszination-kleinraubtiere-mensch-wiesel/115-vernetzungsideen/index.html",
-      "/faszination-kleinraubtiere-mensch-wiesel/25-braun-weisses-hermelin-in-kilchberg/index.html",
-      "/faszination-kleinraubtiere-mensch-wiesel/8-gemischtes-doppel/index.html"
+      "/news/2021-08-11-das-ende-vom-anfang-naturnetz-zimmerberg-wird-aufgebaut/index.html",
+      "/news/2021-08-11-sehenswerte-projekt-videos-mit-interviews-uvm/index.html",
+      "/news/2021-09-20-schlussbericht/index.html",
+      "/news/2021-08-12-gesamtschau-der-wirkungskontrolle/index.html",
+      "/news/2021-08-11-effekt-der-faunagerechten-sanierung-des-durchlasses-zugerstrasse/index.html",
+      "/news/2021-06-24-viel-glck-auf-der-wieselpirsch/index.html",
+      "/news/2021-04-19-138-atlas-der-saeugetiere/index.html",
+      "/news/2019-12-26-127-projektverlaengerung/index.html",
+      "/news/2016-01-29-69-souvenir-helferessen/index.html",
+      "/news/2014-01-29-15-paul-marchesi-ist-verstorbe/index.html"
     ]
   },
   {
