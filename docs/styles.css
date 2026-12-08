@@ -20,6 +20,10 @@ main a {
   display: none;
 }
 
+.quarto-title-meta > div:has(p.date) {
+  display: none;
+}
+
 #iltis {
   display: block;
   margin-left: auto;

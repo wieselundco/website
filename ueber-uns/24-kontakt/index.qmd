@@ -3,6 +3,7 @@ title: 'Kontakt'
 description: |
   Nach Projektende dürfen sie für regionspezifische Fragen und Anliegen zu Wiesel & Co so vorgehen: 
 date: 2021-08-01
+image: kontakt.jpg
 ---
 
 Weiterhin stehen [Ansprechpersonen der einstigen Trägerschaft zur Verfügung.](/ueber-uns/27-die-traegerschaft-wir-stellen-uns-vor/)

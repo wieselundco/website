@@ -3,10 +3,11 @@ title: 'Geldgeber und Partner'
 description: |
   Die acht Naturschutzvereine der Trägerschaft schätzen sich glücklich, auf folgende Geldgeber und Partner zählen zu können: 
 date: 2016-01-15
+image: partner.jpg
 ---
 
 ```{r, echo = FALSE}
-
+#| output: false
 images <- c("Logo_lotteriefonds_ZH.jpg",
   "fls.jpg",
   "2480x236_logo_egs_schriftzug_schwarz.jpg",
@@ -104,12 +105,13 @@ names <- c(
 
 
 library(dplyr)
+```
 
+```{r}
 tibble(logos = "", names = names) %>%
   mutate(names = kableExtra::cell_spec(names, "html",link = urls)) %>%
   kableExtra::kable(col.names = c("",""), format = "html", escape = FALSE) %>%
   kableExtra::column_spec(1,image = images,width = "4cm")
-
 ```
 
 

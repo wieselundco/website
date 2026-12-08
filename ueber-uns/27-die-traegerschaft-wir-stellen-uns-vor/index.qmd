@@ -3,16 +3,15 @@ title: 'Trägerschaft und Ansprechpersonen'
 description: |
   Für das im Jahr 2014 lancierte Projekt Wiesel & Co am Zimmerberg konnten sich acht Naturschutzvereine des Bezirks Horgen begeistern. Es sind dies sieben Sektionen des Bezirks Horgen des Dachverbandes BirdLife Zürich und der Verein Singdrossel von Langnau. Alle Vereine haben das Projekt die ganze Dauer über getragen. 
 date: 2021-01-08
-
-
+image: traegerschaft.jpg
 ---
 
 Der NVV Hirzel fusionierte 2021 mir Natur Horgen. 
 
   Die untenstehenden Ansprechpersonen dürfen für Fragen und Anliegen auch nach Projektende kontaktiert werden.
 
-```{r, echo = FALSE}
-
+```{r}
+#| output: false
 library(dplyr)
 tribble(
   ~image, ~name, ~kontakt, ~email,
@@ -24,9 +23,9 @@ tribble(
   "nsv_thalwil_2.gif", "Natur- und Vogelschutzverein Thalwil","Manuel Brändli", "mailto:braendli.manuel@gmx.ch",
   "NW_Logo_grau_280px.jpg", "Naturschutz Wädenswil","Sabina Stokar", "mailto:ss@naturwaedi.ch"
 ) -> df
+```
 
-
-
+```{r}
 df %>%
   mutate(
     image = "",
@@ -35,14 +34,8 @@ df %>%
   select(-email) %>%
   kableExtra::kable(col.names = c("","", ""),escape = FALSE) %>%
   kableExtra::column_spec(1, image = df$image, width = "4cm") %>% kableExtra::kable_styling()
-
-
 ```
 
-```{r,results='asis', echo = FALSE}
 
-
-
-```
 
 <!--http://wieselundco.ch/ueber-uns/27-die-traegerschaft-wir-stellen-uns-vor-->
