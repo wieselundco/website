@@ -1,0 +1,56 @@
+---
+title: "Sichtungskarte"
+---
+
+```{r}
+#| message: false
+#| warning: false
+library(sf)
+library(tmap)
+library(here)
+
+GPKG <- here::here("karten", "wieselunco_spatial.gpkg")
+read_lyr <- function(nm) st_read(GPKG, layer = nm, quiet = TRUE)
+
+gemeinden  <- read_lyr("gemeinden")
+sichtungen <- read_lyr("sichtungen")
+
+sichtungen <- sichtungen[gemeinden, , ]
+sichtungen_ok <- sichtungen[
+  !is.na(sichtungen$status) &
+    sichtungen$status %in% c(1, 2),
+]
+
+tmap_mode("view")
+
+tm_shape(gemeinden) +
+  tm_borders(col = "#444444", lwd = 1.5, group = "Gemeinden") +
+  tm_shape(sichtungen_ok) +
+  tm_dots(
+    fill = "tierart",
+    fill.scale = tm_scale_categorical(
+      values = c(
+        "Hermelin" = "#e41a1c",
+        "Mauswiesel" = "#377eb8",
+        "Iltis" = "#4daf4a",
+        "Baummarder" = "#ff7f00",
+        "Steinmarder" = "#984ea3"
+      )
+    ),
+    fill.legend = tm_legend(title = "Tierart"),
+    size = 1,
+    id = "tierart",
+    group = "Sichtungen",
+    popup = tm_popup(
+      vars = c(
+        "Tierart" = "tierart",
+        "Datum" = "datum",
+        "Beschreibung" = "beschreibung"
+      )
+    )
+  ) +
+  tm_basemap(c(
+    "Esri Light Gray" = "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+    "Esri Imagery" = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+  ))
+```

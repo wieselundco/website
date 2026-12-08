@@ -31,6 +31,11 @@ website:
             href: Wiesel-und-Co-Projekte.html
           - text: "Externe Projekte"
             href: Externe-Projekte.html
+          - text: "---"
+          - text: "Massnahmenkarte"
+            href: karten/massnahmen.html
+          - text: "Sichtungskarte"
+            href: karten/sichtungen.html
       - text: "Förderung"
         menu:
           - text: "Welche Massnahmen?"
