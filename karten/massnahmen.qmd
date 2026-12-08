@@ -1,6 +1,14 @@
 ---
-title: "Umgesetzte Massnahmen"
+title: "Wiesel und Co am Zimmerberg - realisierte Massnahmen"
 ---
+
+Gemäss den [Projektzielen](Ausgangslage-und-Ziele.qmd) und dem projekteigenen [Bonussystem](Bonus.qmd) wurden von 2014 bis 2021 die Lebensräume von Kleinraubtieren aufgewertet und vernetzt.
+
+In Zusammenarbeit mit Landwirten und anderen Interessengruppen wurden u.a. verschiedene Kleinstrukturen erstellt, Feldscheunen in Stand gestellt und Gewässerdurchlässe faunagerecht saniert (vgl. [Welche Massnahmen?](Welche-Massnahmen.qmd))
+
+Über die Schaltflächen in der Kopfzeile können Abfragen getätigt und Anzeigeoptionen gewählt werden.
+
+Bei Fragen bitte [Kontakt aufnehmen](Ueber-uns.qmd).
 
 ```{css}
 .html-widget {
@@ -34,7 +42,6 @@ size <- 1
 
 ```{r}
 #| column: screen
-#| label: map-massnahmen
 tm_shape(patches) +
   tm_polygons(
     fill = "#a6bddb",
@@ -92,3 +99,4 @@ tm_shape(patches) +
 
 
 ```
+

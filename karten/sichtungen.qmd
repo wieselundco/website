@@ -1,6 +1,17 @@
 ---
-title: "Sichtungen"
+title: "Sichtungsmeldungen bis 2021"
 ---
+
+Diese Webkarte zeigt die ab Projektbeginn gesammelten Beobachtungen von Kleinraubtieren und eine unserer Planungsgrundlagen, die "Korridore und Patches" (vgl. [Anhang C](projekt-ausgangslage/66-beschrieb-umsetzungsphase/index.qmd)).
+
+<!-- Über die Schaltflächen in der Kopfzeile können Abfragen getätigt und Anzeigeoptionen gewählt werden. -->
+
+Nach Projektende können wir leider keine weiteren Sichtungsmeldungen entgegennehmen und bitten Sie um die Nutzung der App von [infofauna/CSCF](https://webfauna.cscf.ch/Webfauna), dem Schweizerischen Zentrum für die Kartografie der Fauna.
+
+Mehr Infos [hier](Beobachtungen.qmd).
+
+Besten Dank für Ihr Engagement.
+
 
 
 ```{css}

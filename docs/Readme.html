@@ -224,8 +224,16 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Netlify Status</figcaption>
 </figure>
 </div>
-<p>I am publishing this website via netlify, because <a href="https://docs.netlify.com/routing/redirects/">website redirects</a> are very simple with netlify. My (Nils) netlify account has been granted access to all <a href="https://github.com/wieselundco">wieselundco github repos</a> and I created an netlify site <a href="https://app.netlify.com/sites/wieselundco">wieselundco</a>. Everytime I push to https://github.com/wieselundco/website, netlify pulls the <em>Publish directory</em>, builds the site and publishes it to <a href="https://wieselundco.netlify.app">wieselundco.netlify.app</a>.</p>
-<p>In the very near future, I need to create a CNAME record in metanet which points wieselundco.ch to https://wieselundco.netlify.app/. Then, I need to <a href="https://app.netlify.com/sites/wieselundco/settings/domain#https">Enable automatic TLS certificates with Let’s Encrypt</a>.</p>
+<p>The site is published via <a href="https://netlify.com">Netlify</a>, because <a href="https://docs.netlify.com/routing/redirects/">URL redirects</a> are very simple to configure there (see <code>_redirects</code>).</p>
+<p><strong>Netlify project:</strong> <a href="https://app.netlify.com/sites/wieselundco">wieselundco</a> (site ID: <code>daf44d97-4a2f-4da6-88b2-d45ea8bc36b1</code>) <strong>Netlify login:</strong> GitHub account <code>ratnanil</code></p>
+<p><strong>Publish workflow:</strong></p>
+<ol type="1">
+<li>Edit source <code>.qmd</code> files and render locally with <code>quarto render</code> (output goes to <code>docs/</code>).</li>
+<li>Commit and push to <a href="https://github.com/wieselundco/website">github.com/wieselundco/website</a>.</li>
+<li>Netlify detects the push, copies the <code>docs/</code> directory as-is, and publishes it to <a href="https://wieselundco.ch">wieselundco.ch</a>.</li>
+</ol>
+<p>Netlify does <strong>not</strong> run Quarto — it only serves the pre-rendered <code>docs/</code> folder. The build command in Netlify is therefore empty; the publish directory is set to <code>docs</code>.</p>
+<p><strong>Domain:</strong> <code>wieselundco.ch</code> has a CNAME record in Metanet pointing to <code>wieselundco.netlify.app</code>. TLS is handled automatically via Let’s Encrypt.</p>
 
 
 </section>
