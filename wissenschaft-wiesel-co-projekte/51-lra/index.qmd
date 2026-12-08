@@ -6,23 +6,12 @@ date: 2015-03-02
 image: lra.png
 ---
 
-<!-- TODO: find the habitat suitability raster data (LRA) and recreate this map — original ZHAW ArcGIS map is no longer available -->
+Die [interaktive Karte](/karten/lra.html){target="_blank"} ist wieder verfügbar.
 
-**Die interaktive Karte ist leider nicht mehr verfügbar.**
+Einzelne Zielarten können über die Ebenen-Steuerung ein- und ausgeblendet werden.
 
-Für Rückfragen zur Entstehungsweise und für Ihre Rückmeldungen
-zur Karte kontaktieren Sie bitte Nils Ratnaweera
-ratnaweera@wieselundco.ch.  
-  
-**Noch ein Hinweis für die Handhabung der online Karte:**  
-In der Grundeinstellung werden die Lebensraum-Potentiale aller drei
-Zielarten (Hermelin, Mauswiesel und Iltis) angezeigt. 
-
-  Für eine bessere
-Übersicht clicken Sie unterhalb dem Titel "Lebensraumanalyse" auf Layer,
-und wählen in der Folge die gewünschte Zielart aus. In der Menu-Leiste
-finden Sie zudem einige weitere praktische Einstellungsmöglichkeiten wie
-die Legende.
+Für Rückfragen zur Entstehungsweise kontaktieren Sie bitte Nils Ratnaweera
+ratnaweera@wieselundco.ch.
 
  
 

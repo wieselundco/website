@@ -2,6 +2,9 @@
 title: "Sichtungsmeldungen bis 2021"
 ---
 
+:::{.callout-note collapse="true" title="Weitere Infos"}
+
+
 Diese Webkarte zeigt die ab Projektbeginn gesammelten Beobachtungen von Kleinraubtieren und eine unserer Planungsgrundlagen, die "Korridore und Patches" (vgl. [Anhang C](projekt-ausgangslage/66-beschrieb-umsetzungsphase/index.qmd)).
 
 <!-- Über die Schaltflächen in der Kopfzeile können Abfragen getätigt und Anzeigeoptionen gewählt werden. -->
@@ -12,6 +15,7 @@ Mehr Infos [hier](Beobachtungen.qmd).
 
 Besten Dank für Ihr Engagement.
 
+:::
 
 
 ```{css}

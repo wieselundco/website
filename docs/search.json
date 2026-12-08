@@ -683,7 +683,7 @@
     "href": "wissenschaft-wiesel-co-projekte/51-lra/index.html",
     "title": "Lebensraumanalyse für den Bezirk Horgen",
     "section": "",
-    "text": "Die interaktive Karte ist leider nicht mehr verfügbar.\nFür Rückfragen zur Entstehungsweise und für Ihre Rückmeldungen zur Karte kontaktieren Sie bitte Nils Ratnaweera ratnaweera@wieselundco.ch.\nNoch ein Hinweis für die Handhabung der online Karte:\nIn der Grundeinstellung werden die Lebensraum-Potentiale aller drei Zielarten (Hermelin, Mauswiesel und Iltis) angezeigt.\nFür eine bessere Übersicht clicken Sie unterhalb dem Titel “Lebensraumanalyse” auf Layer, und wählen in der Folge die gewünschte Zielart aus. In der Menu-Leiste finden Sie zudem einige weitere praktische Einstellungsmöglichkeiten wie die Legende.\nUrheberrechtshinweis\nDas Resultat der studentischen Arbeit ist im Eigentum der Zürcher Hochschule für Angewandte Wissenschaften."
+    "text": "Die interaktive Karte ist wieder verfügbar.\nEinzelne Zielarten können über die Ebenen-Steuerung ein- und ausgeblendet werden.\nFür Rückfragen zur Entstehungsweise kontaktieren Sie bitte Nils Ratnaweera ratnaweera@wieselundco.ch.\nUrheberrechtshinweis\nDas Resultat der studentischen Arbeit ist im Eigentum der Zürcher Hochschule für Angewandte Wissenschaften."
   },
   {
     "objectID": "Anpacken.html",
@@ -914,7 +914,7 @@
     "href": "karten/massnahmen.html",
     "title": "Wiesel und Co am Zimmerberg - realisierte Massnahmen",
     "section": "",
-    "text": "Gemäss den Projektzielen und dem projekteigenen Bonussystem wurden von 2014 bis 2021 die Lebensräume von Kleinraubtieren aufgewertet und vernetzt.\nIn Zusammenarbeit mit Landwirten und anderen Interessengruppen wurden u.a. verschiedene Kleinstrukturen erstellt, Feldscheunen in Stand gestellt und Gewässerdurchlässe faunagerecht saniert (vgl. Welche Massnahmen?)\nÜber die Schaltflächen in der Kopfzeile können Abfragen getätigt und Anzeigeoptionen gewählt werden.\nBei Fragen bitte Kontakt aufnehmen."
+    "text": "NoteWeitere Infos\n\n\n\n\n\nGemäss den Projektzielen und dem projekteigenen Bonussystem wurden von 2014 bis 2021 die Lebensräume von Kleinraubtieren aufgewertet und vernetzt.\nIn Zusammenarbeit mit Landwirten und anderen Interessengruppen wurden u.a. verschiedene Kleinstrukturen erstellt, Feldscheunen in Stand gestellt und Gewässerdurchlässe faunagerecht saniert (vgl. Welche Massnahmen?)\nÜber die Schaltflächen in der Kopfzeile können Abfragen getätigt und Anzeigeoptionen gewählt werden.\nBei Fragen bitte Kontakt aufnehmen."
   },
   {
     "objectID": "KNOWLEDGE.html",
@@ -991,6 +991,13 @@
     "href": "karten/sichtungen.html",
     "title": "Sichtungsmeldungen bis 2021",
     "section": "",
-    "text": "Diese Webkarte zeigt die ab Projektbeginn gesammelten Beobachtungen von Kleinraubtieren und eine unserer Planungsgrundlagen, die “Korridore und Patches” (vgl. Anhang C).\n\nNach Projektende können wir leider keine weiteren Sichtungsmeldungen entgegennehmen und bitten Sie um die Nutzung der App von infofauna/CSCF, dem Schweizerischen Zentrum für die Kartografie der Fauna.\nMehr Infos hier.\nBesten Dank für Ihr Engagement."
+    "text": "NoteWeitere Infos\n\n\n\n\n\nDiese Webkarte zeigt die ab Projektbeginn gesammelten Beobachtungen von Kleinraubtieren und eine unserer Planungsgrundlagen, die “Korridore und Patches” (vgl. Anhang C).\n\nNach Projektende können wir leider keine weiteren Sichtungsmeldungen entgegennehmen und bitten Sie um die Nutzung der App von infofauna/CSCF, dem Schweizerischen Zentrum für die Kartografie der Fauna.\nMehr Infos hier.\nBesten Dank für Ihr Engagement."
+  },
+  {
+    "objectID": "karten/lra.html",
+    "href": "karten/lra.html",
+    "title": "Lebensraumanalyse Bezirk Horgen",
+    "section": "",
+    "text": "NoteWeitere Infos\n\n\n\n\n\nLebensraum-Eignungskarte für die drei Zielarten des Projekts, erstellt von Nils Ratnaweera im Rahmen seines Masterstudiums an der ZHAW. Die Karte zeigt die anhand verfügbarer Geodaten berechnete Eignung als Jagdgrund (Bericht).\nÜber die Ebenen-Steuerung kann zwischen den drei Zielarten gewechselt werden.\nMehr Infos hier."
   }
 ]

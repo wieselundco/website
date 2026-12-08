@@ -36,6 +36,8 @@ website:
             href: karten/massnahmen.html
           - text: "Sichtungskarte"
             href: karten/sichtungen.html
+          - text: "Lebensraumanalyse"
+            href: karten/lra.html
       - text: "Förderung"
         menu:
           - text: "Welche Massnahmen?"

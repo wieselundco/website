@@ -1,0 +1,86 @@
+---
+title: "Lebensraumanalyse Bezirk Horgen"
+---
+
+:::{.callout-note collapse="true" title="Weitere Infos"}
+
+Lebensraum-Eignungskarte für die drei Zielarten des Projekts, erstellt von Nils Ratnaweera im Rahmen seines Masterstudiums an der ZHAW. Die Karte zeigt die anhand verfügbarer Geodaten berechnete Eignung als Jagdgrund ([Bericht](/projekt-ausgangslage/66-beschrieb-umsetzungsphase/AnhangB_Ratnaweera_Tutorial_II_red.pdf)).
+
+Über die Ebenen-Steuerung kann zwischen den drei Zielarten gewechselt werden.
+
+Mehr Infos [hier](/wissenschaft-wiesel-co-projekte/51-lra/).
+
+:::
+
+```{css}
+.html-widget {
+  height: calc(80vh) !important;
+}
+```
+
+```{r}
+#| message: false
+#| warning: false
+library(sf)
+library(tmap)
+library(here)
+
+GPKG <- here::here("karten", "Hermelin_Mauswiesel_Iltis.gpkg")
+read_lyr <- function(nm) st_read(GPKG, layer = nm, quiet = TRUE)
+
+hermelin   <- read_lyr("Hermelin")
+mauswiesel <- read_lyr("Mauswiesel")
+iltis      <- read_lyr("Iltis")
+
+tmap_mode("view")
+```
+
+```{r}
+#| column: screen
+tm_shape(hermelin) +
+  tm_polygons(
+    fill = "GRIDCODE",
+    fill.scale = tm_scale_categorical(
+      values = c("4" = "#74c476", "5" = "#006d2c"),
+      labels = c("4" = "geeignet", "5" = "sehr geeignet")
+    ),
+    fill_alpha = 0.5,
+    col = NA,
+    fill.legend = tm_legend(title = "Eignung"),
+    id = "GRIDCODE",
+    group = "Hermelin"
+  ) +
+  tm_shape(mauswiesel) +
+  tm_polygons(
+    fill = "GRIDCODE",
+    fill.scale = tm_scale_categorical(
+      values = c("4" = "#fc9272", "5" = "#cb181d"),
+      labels = c("4" = "geeignet", "5" = "sehr geeignet")
+    ),
+    fill_alpha = 0.5,
+    col = NA,
+    fill.legend = tm_legend(title = "Eignung"),
+    id = "GRIDCODE",
+    group = "Mauswiesel"
+  ) +
+  tm_shape(iltis) +
+  tm_polygons(
+    fill = "GRIDCODE",
+    fill.scale = tm_scale_categorical(
+      values = c("4" = "#6baed6", "5" = "#08519c"),
+      labels = c("4" = "geeignet", "5" = "sehr geeignet")
+    ),
+    fill_alpha = 0.5,
+    col = NA,
+    fill.legend = tm_legend(title = "Eignung"),
+    id = "GRIDCODE",
+    group = "Iltis"
+  ) +
+  tm_group("Iltis", control = "radio") +
+  tm_group("Mauswiesel", control = "radio") +
+  tm_group("Hermelin", control = "radio") +
+  tm_basemap(c(
+    "Esri Light Gray" = "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}"
+    # "Esri Imagery" = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+  ), group.control = "check")
+```
