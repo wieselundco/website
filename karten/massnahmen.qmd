@@ -1,6 +1,12 @@
 ---
-title: "Massnahmenkarte"
+title: "Umgesetzte Massnahmen"
 ---
+
+```{css}
+.html-widget {
+  height: calc(80vh) !important;
+}
+```
 
 ```{r}
 #| message: false
@@ -24,7 +30,11 @@ saniert <- feldscheunen[
 
 tmap_mode("view")
 size <- 1
+```
 
+```{r}
+#| column: screen
+#| label: map-massnahmen
 tm_shape(patches) +
   tm_polygons(
     fill = "#a6bddb",
@@ -69,7 +79,7 @@ tm_shape(patches) +
   tm_shape(strukturen) +
   tm_dots(
     fill = "typ_name",
-    fill.scale = tm_scale_categorical(values = "Set2"),
+    fill.scale = tm_scale_categorical(values = "brewer.set2"),
     fill.legend = tm_legend(title = "Struktur-Typ"),
     size = size,
     id = "typ_name",
@@ -79,4 +89,6 @@ tm_shape(patches) +
     "Esri Light Gray" = "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
     "Esri Imagery" = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
   ))
+
+
 ```

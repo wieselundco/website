@@ -5,13 +5,13 @@ description: |
 date: 2020-05-20
 ---
 
-Rund 600 Meldungen wurden als “plausibel” oder “sicher” beurteilt und sind auf der <a href="/maps/map_sichtungen.html" target="_blank">interaktiven Sichtungskarte von Wiesel & Co am Zimmerberg</a> abrufbar.
+Rund 600 Meldungen wurden als “plausibel” oder “sicher” beurteilt und sind auf der [interaktiven Sichtungskarte von Wiesel & Co am Zimmerberg](/karten/sichtungen.html){target="_blank"} abrufbar.
 
 Dieser umfassende Datensatz wird übrigens auch in der <a href="http://erfolgskontrolle.wieselundco.ch/" target="_blank">Wirkungskontrolle der Aufwertungsmassnahmen für Wiesel und Co. am Zimmerberg</a> behandelt. 
 
 Möglicherweise fragen Sie sich, warum das Mauswiesel in der Region so selten zu sein scheint?  [Wir haben auch nur vage Antworten.](21-Plakat Mauswiesel Erfassung_2021.pdf)
 
-Folgend einige Tipps zur Benutzung der <a href="/maps/map_sichtungen.html" target="_blank">interaktiven Sichtungskarte von Wiesel & Co am Zimmerberg</a>:
+Folgend einige Tipps zur Benutzung der [interaktiven Sichtungskarte von Wiesel & Co am Zimmerberg](/karten/sichtungen.html){target="_blank"}:
 
 - Die Legende kann über das linke Bedienfeld oben rechts in der Kopfzeile eingesehen werden.
 

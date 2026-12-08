@@ -27,7 +27,7 @@ Die Resultate der erwähnten systematischen Wirkungskontrolle im Herbst 2019 und
 
 Diese Zahlen sind im nationalen wie internationalen Vergleich sehr hoch, was ebenso durch die **spontanen Wirkungskontrollen** bestätigt wird [(Bsp. von 2015/2016)](/wirkungskontrolle/80-massnahmen-sind-nachweislich-attrakti/). 
 
-Die Grössenverhältnisse der Nachweise zwischen unseren drei Zielarten werden zudem durch den Datensatz der gesammelten <a href="/maps/map_sichtungen.html" target="_blank">**Beobachtungsmeldungen**</a> bestätigt.
+Die Grössenverhältnisse der Nachweise zwischen unseren drei Zielarten werden zudem durch den Datensatz der gesammelten [**Beobachtungsmeldungen**](/karten/sichtungen.html){target="_blank"} bestätigt.
 
 Interessant ist auch die folgende **Erkenntnis für die Praxis**: 
 Sind die Holzstrukturen aus grobem Material aufgebaut, steigt ihre Attraktivität für Hermelin und Iltis signifikant. 

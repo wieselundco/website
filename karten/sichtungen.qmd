@@ -1,6 +1,13 @@
 ---
-title: "Sichtungskarte"
+title: "Sichtungen"
 ---
+
+
+```{css}
+.html-widget {
+  height: calc(80vh) !important;
+}
+```
 
 ```{r}
 #| message: false
@@ -22,7 +29,10 @@ sichtungen_ok <- sichtungen[
 ]
 
 tmap_mode("view")
+```
 
+```{r}
+#| column: screen
 tm_shape(gemeinden) +
   tm_borders(col = "#444444", lwd = 1.5, group = "Gemeinden") +
   tm_shape(sichtungen_ok) +

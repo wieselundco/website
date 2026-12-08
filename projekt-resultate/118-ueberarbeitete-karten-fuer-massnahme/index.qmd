@@ -20,7 +20,7 @@ und dem [projekteigenen Bonussystem](/Bonus.html) verschiedene Kleinstrukturen
 erstellt, Feldscheunen in Stand gestellt und Gewässerdurchlässe
 faunagerecht saniert.
 
-**Diese Massnahmentypen werden auf der <a href='/maps/map_massnahmen.html' target='_blank'>Massahmenkarte</a> als Punkte mit verschiedenen Farben dargestellt.**
+**Diese Massnahmentypen werden auf der [Massahmenkarte](/karten/massnahmen.html){target="_blank"} als Punkte mit verschiedenen Farben dargestellt.**
 
 Die Legende kann über das linke Bedienfeld "Aufzählung" oben rechts in
 der Kopfzeile eingesehen werden.  
@@ -40,7 +40,7 @@ geografischen Namen (Flurnamen, Adressen, Gemeinden etc.) gesucht
 werden. 
 
 **Mit Hilfe
-der <a href='/maps/map_sichtungen.html' target='_blank'>Sichtungskarte</a> können
+der [Sichtungskarte](/karten/sichtungen.html){target="_blank"} können
 Sie die erfassten Sichtungsmeldungen von Kleinraubtieren ansehen.**
 Ähnlich der obigen Beschreibung können Sie auch hier Abfragen und Ebeneneinstellungen vornehmen.
 

@@ -20,7 +20,7 @@ Erneut können wir eine sehr positive Bilanz ziehen. Was die Realisierung der bi
   
 Karte mit der eindrücklichen Übersicht über die bis Ende 2017 realisierten Massnahmen von Wiesel & Co am Zimmerberg:
 
-<iframe src="/maps/map_massnahmen.html" width="100%" height="500px" frameborder="0"></iframe>
+[Massnahmenkarte](/karten/massnahmen.html){target="_blank"}
 
 
 

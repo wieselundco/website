@@ -13,7 +13,7 @@ image: ausschnitt_MnGIS16.JPG
 
    Über die Schaltfläche Layer kann z.B. unser Planungsinstrument mit den schematischen Vernetzungskorridoren angezeigt werden.  
      
-   <iframe src="/maps/map_massnahmen.html" width="100%" height="500px" frameborder="0"></iframe>
+   [Massnahmenkarte](/karten/massnahmen.html){target="_blank"}
 
 ```{r , echo = FALSE}
 knitr::include_graphics('ausschnitt_MnGIS16.JPG', error = FALSE) #images/bilder/GIS/ausschnitt_MnGIS16.JPG
