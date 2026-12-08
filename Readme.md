@@ -5,7 +5,18 @@
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/daf44d97-4a2f-4da6-88b2-d45ea8bc36b1/deploy-status)](https://app.netlify.com/sites/wieselundco/deploys)
 
-I am publishing this website via netlify, because [website redirects](https://docs.netlify.com/routing/redirects/) are very simple with netlify. My (Nils) netlify account has been granted access to all [wieselundco github repos](https://github.com/wieselundco) and I created an netlify site [wieselundco](https://app.netlify.com/sites/wieselundco). Everytime I push to https://github.com/wieselundco/website, netlify pulls the *Publish directory*, builds the site and publishes it to [wieselundco.netlify.app](https://wieselundco.netlify.app). 
+The site is published via [Netlify](https://netlify.com), because [URL redirects](https://docs.netlify.com/routing/redirects/) are very simple to configure there (see `_redirects`).
 
-In the very near future, I need to create a CNAME record in metanet which points wieselundco.ch to https://wieselundco.netlify.app/. Then, I need to [Enable automatic TLS certificates with Let’s Encrypt](https://app.netlify.com/sites/wieselundco/settings/domain#https).
+**Netlify project:** [wieselundco](https://app.netlify.com/sites/wieselundco) (site ID: `daf44d97-4a2f-4da6-88b2-d45ea8bc36b1`)
+**Netlify login:** GitHub account `ratnanil`
+
+**Publish workflow:**
+
+1. Edit source `.qmd` files and render locally with `quarto render` (output goes to `docs/`).
+2. Commit and push to [github.com/wieselundco/website](https://github.com/wieselundco/website).
+3. Netlify detects the push, copies the `docs/` directory as-is, and publishes it to [wieselundco.ch](https://wieselundco.ch).
+
+Netlify does **not** run Quarto — it only serves the pre-rendered `docs/` folder. The build command in Netlify is therefore empty; the publish directory is set to `docs`.
+
+**Domain:** `wieselundco.ch` has a CNAME record in Metanet pointing to `wieselundco.netlify.app`. TLS is handled automatically via Let’s Encrypt.
 
