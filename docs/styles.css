@@ -30,3 +30,8 @@ main a {
   margin-right: auto;
   /* width: 50%; */
 }
+
+/* Keep leaflet layer control always expanded */
+.leaflet-control-layers-toggle { display: none !important; }
+.leaflet-control-layers-list   { display: block !important; }
+.leaflet-control-layers        { padding: 6px 10px 6px 6px !important; }

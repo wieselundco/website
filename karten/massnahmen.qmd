@@ -25,6 +25,7 @@ Bei Fragen bitte [Kontakt aufnehmen](Ueber-uns.qmd).
 #| warning: false
 library(sf)
 library(tmap)
+library(purrr)
 library(here)
 
 GPKG <- here::here("karten", "wieselunco_spatial.gpkg")
@@ -42,6 +43,24 @@ saniert <- feldscheunen[
 
 tmap_mode("view")
 size <- 1
+
+typ_colors <- c(
+  "Asthaufen"           = "#66c2a5",
+  "Asthaufen (doppelt)" = "#fc8d62",
+  "faunager. Durchlass" = "#8da0cb",
+  "Feldscheune"         = "#e78ac3",
+  "Gebueschgruppe"      = "#a6d854",
+  "Grossstruktur"       = "#ffd92f",
+  "Steinhaufen"         = "#e5c494",
+  "Winterquartier"      = "#b3b3b3"
+)
+
+strukturen_layers <-
+  strukturen |>
+  (\(x) split(x, x$typ_name))() |>
+  imap(\(x, y) tm_shape(x) +
+    tm_dots(fill = unname(typ_colors[y]), size = size, id = "typ_name", group = y)) |>
+  Reduce("+", x = _)
 ```
 
 ```{r}
@@ -87,15 +106,7 @@ tm_shape(patches) +
     id = "kuerzel",
     group = "Sanierte Feldscheunen"
   ) +
-  tm_shape(strukturen) +
-  tm_dots(
-    fill = "typ_name",
-    fill.scale = tm_scale_categorical(values = "brewer.set2"),
-    fill.legend = tm_legend(title = "Struktur-Typ"),
-    size = size,
-    id = "typ_name",
-    group = "Kleinstrukturen"
-  ) +
+  strukturen_layers +
   tm_basemap(c(
     "Esri Light Gray" = "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
     "Esri Imagery" = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
